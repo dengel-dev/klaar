@@ -5,7 +5,7 @@ use tracing::{info, warn};
 
 use crate::config::GlobalConfig;
 use crate::db::KlaarDb;
-use crate::embedder::Embedder;
+use crate::embedder::LazyEmbedder;
 use crate::mcp::{error_content, text_content};
 use crate::tools::{apply, diagram, gatekeeper, ls, memory, read, search};
 use crate::utils::safe_truncate;
@@ -297,7 +297,7 @@ pub async fn dispatch(
     args: &Value,
     db: &Arc<KlaarDb>,
     config: &Arc<GlobalConfig>,
-    embedder: &Arc<tokio::sync::RwLock<Option<Arc<Embedder>>>>,
+    embedder: &Arc<LazyEmbedder>,
     cache: &Arc<SearchCache>,
 ) -> Value {
     match name {
@@ -618,7 +618,7 @@ async fn dispatch_fast_apply(
 async fn dispatch_store_memory(
     args: &Value,
     db: &Arc<KlaarDb>,
-    embedder_cfg: &Arc<tokio::sync::RwLock<Option<Arc<Embedder>>>>,
+    embedder_cfg: &Arc<LazyEmbedder>,
 ) -> Value {
     let key = match args["key"].as_str() {
         Some(s) => s.to_string(),
@@ -641,7 +641,7 @@ async fn dispatch_store_memory(
         })
         .unwrap_or_default();
 
-    let embedder = embedder_cfg.read().await.clone();
+    let embedder = crate::embedder::get(embedder_cfg).await;
     match memory::store_memory(db, &embedder, key, content, tags, project).await {
         Ok(result) => text_content(format!(
             "Stored memory '{}' in project '{}' (embedding: {})",
@@ -660,7 +660,7 @@ async fn dispatch_store_memory(
 async fn dispatch_recall_memory(
     args: &Value,
     db: &Arc<KlaarDb>,
-    embedder_cfg: &Arc<tokio::sync::RwLock<Option<Arc<Embedder>>>>,
+    embedder_cfg: &Arc<LazyEmbedder>,
 ) -> Value {
     let query = match args["query"].as_str() {
         Some(s) => s.to_string(),
@@ -677,7 +677,7 @@ async fn dispatch_recall_memory(
         .unwrap_or(5)
         .min(RECALL_LIMIT_MAX as u64) as u32;
 
-    let embedder = embedder_cfg.read().await.clone();
+    let embedder = crate::embedder::get(embedder_cfg).await;
     match memory::recall_memory(db, &embedder, query, project, limit).await {
         Ok(result) => {
             if result.memories.is_empty() {
@@ -1595,6 +1595,24 @@ mod wiki_dispatch_tests {
             .path()
             .join(".klaar/wiki-state/quality-report.json")
             .is_file());
+        Ok(())
+    }
+}
+
+#[cfg(test)]
+mod lazy_embedder_tests {
+    use super::*;
+
+    #[tokio::test]
+    async fn a_tool_that_needs_no_embedding_leaves_the_model_unloaded() -> anyhow::Result<()> {
+        let dir = tempfile::tempdir()?;
+        let db = Arc::new(crate::db::init(dir.path()).await?);
+        let config = Arc::new(GlobalConfig::default());
+        let embedder = Arc::new(LazyEmbedder::new());
+        let cache = Arc::new(SearchCache::new());
+        let args = json!({ "file_path": "src/lib.rs", "project": "p" });
+        dispatch("get_why", &args, &db, &config, &embedder, &cache).await;
+        assert!(!embedder.initialized());
         Ok(())
     }
 }

@@ -7,6 +7,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ---
 
 ## [Unreleased]
+### Changed
+* `klaar serve` loads the embedding model on the first `store_memory` or `recall_memory` call instead of at startup. An idle server now holds about 4 MB instead of about 326 MB; the first memory call pays the load once. A failed load is remembered and later calls fall back to BM25, as before.
+
 ### Fixed
 * Rust `mod` and `use crate::` dependency edges now resolve per crate (the nearest `src` ancestor), so a Cargo workspace scanned from its root yields edges instead of none. Before, only a single crate scanned at its own root resolved; on a 48-file, 11-crate workspace the facts had 0 dependencies and now list them.
 
