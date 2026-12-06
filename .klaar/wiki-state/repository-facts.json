@@ -235,13 +235,13 @@
       "path": "src/embedder/mod.rs",
       "language": "Rust",
       "kind": "Source",
-      "bytes": 2394,
-      "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+      "bytes": 3006,
+      "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
       "evidence": {
-        "id": "evidence-3a1b244d1e96151e1a6128c651c79cf2e201a82eda02a9dd11ab0401f7438187",
+        "id": "evidence-be62eeffcb90e58688c31dc37aa2b7f8b8edfd0d7f09ea63aef9fcc358857d92",
         "source": "src/embedder/mod.rs",
         "range": null,
-        "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
         "evidence_kind": "File"
       },
       "symbol_ids": [
@@ -250,7 +250,9 @@
         "symbol-c67d264e0e1d48854166522fdbc179e08dcfa35c9f9d4ea1340268c3865142f9",
         "symbol-1603f36f21f5986ad1824e8038c38421610f5e637a6f4b965e8601d763c64acb",
         "symbol-ad29d29e65a52007054706508e4a24bf4e4d88c296dc35a6451ea509c6dc7420",
-        "symbol-8b220d612d3c863a53c28a1c39923ea05118394ba87dd644060cbc62c4e2d7ef"
+        "symbol-8b220d612d3c863a53c28a1c39923ea05118394ba87dd644060cbc62c4e2d7ef",
+        "symbol-64d401a06b494c0bc9052da1f36ec36b8e46598d0a3f1bfcf81c0db8e6ce803b",
+        "symbol-0ae3742c7c1e70a1956d11cf29c61f1d918e29b130b1b7e4ceb20ff2fdb4e2eb"
       ]
     },
     {
@@ -274,13 +276,13 @@
       "path": "src/main.rs",
       "language": "Rust",
       "kind": "Source",
-      "bytes": 37447,
-      "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+      "bytes": 37071,
+      "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
       "evidence": {
-        "id": "evidence-1c88e0969711ae1cfdc968d3dedb1477a205d0853e3c45c198cb3dfd73a29080",
+        "id": "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49",
         "source": "src/main.rs",
         "range": null,
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "File"
       },
       "symbol_ids": [
@@ -299,32 +301,31 @@
         "symbol-439e1092256d3aa1e693242eef875f5aa38eb78269708a21dce071d7ce7ebad5",
         "symbol-a9890d818aba905c739d9f906f653f0b5c1b5cce70a9c98e819b08b5aa6bd0e8",
         "symbol-9ee38fdd199b2cf306d3596dfaea1ff2ab2292d5edfbbe0aef06d73d765965f0",
-        "symbol-60a0c9c2992ad573a3cec0a1870a6513f51633d79591e04269cd101d85b2dedb",
-        "symbol-df68847f8f6cc1f1358f489334300817c2357e7805417c177b9a6564ae7eef0d",
-        "symbol-0b7ab9f935fcdf58d3be4450afd98ffb61933c3c0a9e9b84d32266976a41c4bb",
-        "symbol-6562989823c7b4ca91888b70c7973b1406bee819cade0fef9fb691f61854b7e2",
-        "symbol-957350ff20bf2c72f0e8abadfac38c57ab3367d3f8b3327ba53ad760304e3ce9",
-        "symbol-b4174cbf03bd9b5b881ad23410ea3bea151fab4587993f500a1c71c87007bad7",
-        "symbol-f9e10cf6d733b7be4f831c908f65c7dc75c7f7bacb93c0c0ce1a200894ef88c9",
-        "symbol-0342354c3213b9e135cd6fbb8f1c1fe1781ae92243820b5cc44a04ef5b99daa6",
-        "symbol-53019553adb3224c4ce0bd75e0b5ce855103397223357e3a7febe42d843a1779",
-        "symbol-bc206a7b4a1bb9fae40d5b7390709aec8c536c4e971c04ad3cab9cc8607a4a0f",
-        "symbol-69b981443c29b55d1ba6899765f9278b06501cf26081f9bee4617c13523120bb",
-        "symbol-2d6419623506d37a5ca2a171181a41ea0a2641e24a8770ef84432e71dc2f0be9",
-        "symbol-f11d47409bfca998d1e372ce7b79e777cc23763c236ff845753c6def25213ce7",
-        "symbol-2c11115da3330f668915df04de93eaab65307c076bce0d27756226c947384916",
-        "symbol-f4680ce875ccda3e99dd031e4e47a60a97ee3cbfeb8f5e87cb105f1aebd7a7e7",
-        "symbol-6d54e484fa330ce16357a398d56ec091b58d3643227a019ac33712b63640f38d",
-        "symbol-f65f41dfdc60bd61beee251134b0708353b169865da8c14f01f3df71e2448920",
-        "symbol-44ef89aa5654e4fe99b713c4343277a2e536dae5d24b852a8da11a9fc720ebd0",
-        "symbol-93b130e2aa28162f775b9e4212d9635b81ac6bd383be24485a1223aa4b1548ae",
-        "symbol-7f1fcebaf08b1ed358af26ca8a0559070c0b7d3ca153f3ceae56cea11c99a743",
-        "symbol-945b8090151a8d4e916e44025cec1e7a0601018d8a9c0b77625f13606a81a6c7",
-        "symbol-a1ec1767cc02ccbd3ae9b87e0162632b6048ce25c64c576bcdb86a1609006bb3",
-        "symbol-4478ca2bcc8367ba7b46f63f826dd01cab202a2d1e9835cb5fb0b18bbce500b1",
-        "symbol-29dc4fa640767a770aada2373f78ee4838bfe80d3ba7e59c77f565800e8fff46",
-        "symbol-cf5689aceb617806fb507306cacee328e0dbc8eda901d6ffe3f09a81d0f1cd93",
-        "symbol-a752793314e140aea3d202acea80166734cc3676d128c1601d290557817541f3"
+        "symbol-d528d6aa113cff5644943a90f2bbe74f01b6a889ca9c9d54e1d785e5d41d2c30",
+        "symbol-d4f8d81b737b530f21de4da58f92030da5dd857f37e12761104ea17201cd6743",
+        "symbol-c916fd0566a2c03a122b5759ad3f3ec28639906306641709a28ea026cf3d7ad8",
+        "symbol-551e846aa929aa26b4dfac59e41888a2712f4b8eb7159583c79e7cb389d1f2e4",
+        "symbol-9afe1ebd4ce2dc9531e6bba5078625b45ee0b24d0ab2e7cb614c91563ea484aa",
+        "symbol-65ed40fbd5ec9dc4e96b11d21d6915416a994396b1d745e26a89d4a702e66c3f",
+        "symbol-8e0eff3bd87c7f10d8a7d7286d8ee1f66f55f9b00a99b46ad12e38cd3e975431",
+        "symbol-100edcf0cba8fbb51d1982be04baae384ac26a9d5705c7f3d6ad4dbe2859fb1f",
+        "symbol-7d4232af79951b0f9b689e749451959217d62375b08d6524626f3133a13683b8",
+        "symbol-a311ff89c2def90ea1bb650fad89bbde8b5e80469218cf32219fedcf42ee428c",
+        "symbol-7055e9fdbb8f936d322ba5398a26919ce9f4c455174fb055bc00a3554e75bea0",
+        "symbol-85b7927bccc59ddfbfe2fd44ebcf316f83edf6d537e695bf61381aad44617ab2",
+        "symbol-1ded285a1f4b0f77fc13eb26c95f54ccc30155e774729bfa7cc66abf0f6b5175",
+        "symbol-bace3ca1a3c8f833d9c10c3b5cd57f4904a10513136e4d80cbf4357a148910a1",
+        "symbol-1fdad21f1da8c74036ae2bf02ec83c1c99fac731577f934a9f85e3aa683eb6a0",
+        "symbol-5339343e848f7886516feb4d2b10f3f904d110cba23aae2ae8cb7522962de869",
+        "symbol-e09426f91d9f05ad530286689b6696d3c14c7200ebaa2b835eb2da38e91cc5b7",
+        "symbol-f94ad72b720b4777316d5de19584e3481b49c11350246784d993b8ba135d270e",
+        "symbol-e108fb7a22b57d095e91c4514fb8d79fe86265654555b9ad364c643e19b4f181",
+        "symbol-7c53954cc58ddf1a5bd7b4c57ed7b755f9706a5d3ed71399dc4c008ac706c692",
+        "symbol-131df1387bac35f6f613286769a6f29a6264cc43ebc00f5f7b6759fcdbf1cb1c",
+        "symbol-fcf6761b158042c939641b24b046db6d0e691bfa46049ed9f49c20755514f8ca",
+        "symbol-7740bdb94cd62a59e21019ec40e3cb531a63aa9160fd74d5ba704f6cc1535c35",
+        "symbol-82b9ce594aa6de404a64aef50cf63124734b45531c70ccd2a2ad8d3405b61e17",
+        "symbol-edd900e855cd1a3ba1a80ecfaa2469d561da074454e5338fbd517dbfc37a6c2b"
       ]
     },
     {
@@ -356,13 +357,13 @@
       "path": "src/mcp/tools.rs",
       "language": "Rust",
       "kind": "Source",
-      "bytes": 66977,
-      "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+      "bytes": 67555,
+      "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
       "evidence": {
-        "id": "evidence-f3d5971e0add79db7c8295552c18a2aff2642d80d9a8ea0334aea787efbdc032",
+        "id": "evidence-a538c44a88c31d0949fee67e4b60f2931331eb8e48db14711bcc24cc6079270f",
         "source": "src/mcp/tools.rs",
         "range": null,
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "File"
       },
       "symbol_ids": [
@@ -372,7 +373,7 @@
         "symbol-2d165a1290ed7895a38644940467646b726909d32529a832e803d23dac0b15c1",
         "symbol-42b89b709cc5b5655462d3141a8adef3d9f61ba01c8182bda68f6cc15320325d",
         "symbol-97554687007446c9c9c09dfc33031f10e1353247a25f9b815b0121fd0e1e50e3",
-        "symbol-e6349d35a9da90eece05c36b6abecc924615447b5a00d37f6a179df1273c7dac",
+        "symbol-4ee0944022619b45ba47c6f1751c5e81f8f2b91861e9c0d5e0748bdb90a9d14a",
         "symbol-a298b7b83526ee6c59b110a65b6088ffe5ae9b64bdefd8075c15223c188cdf7d",
         "symbol-e767e1d12154f4cdec3b56bb37ad73a6947639d5195d1a9a35a19a7a39eb1ce6",
         "symbol-a6939905fc8cd3d6571858443774b10efdf6f109db96b6a8cba8d2dc17ea1396",
@@ -3871,7 +3872,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-455963ef3b5b9e387ba6ac2b151272d29f91037d79c7449c5c929137f23157f4",
+        "id": "evidence-e8ae9570679d94a6c91f4b42504842a549eaac892a547a4f86b060d9c4256e32",
         "source": "src/embedder/mod.rs",
         "range": {
           "start_line": 1,
@@ -3879,7 +3880,7 @@
           "end_line": 1,
           "end_column": 1
         },
-        "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
         "evidence_kind": "Symbol"
       }
     },
@@ -3896,7 +3897,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-9e7ffaf78c71c6d34e1d43482aa31de63867509da89c0d85ea5f358dce2dc4ac",
+        "id": "evidence-535a56574490eb539777a7239698acdcc9e838886eff521215518575a5faa637",
         "source": "src/embedder/mod.rs",
         "range": {
           "start_line": 2,
@@ -3904,7 +3905,7 @@
           "end_line": 2,
           "end_column": 1
         },
-        "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
         "evidence_kind": "Symbol"
       }
     },
@@ -3921,7 +3922,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-14390c761b1aaea0811ef09b16a8da130daa2296393e68c8549c2fec56974662",
+        "id": "evidence-f36461726cb6c9f0b84735de6da0869380f6837cc4e42eb97b1176e22d1c4003",
         "source": "src/embedder/mod.rs",
         "range": {
           "start_line": 5,
@@ -3929,7 +3930,7 @@
           "end_line": 5,
           "end_column": 1
         },
-        "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
         "evidence_kind": "Symbol"
       }
     },
@@ -3946,7 +3947,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-01fb97d3b6fd8c65dc0e4d7879d67cb5513381458109043b523accfe0157c919",
+        "id": "evidence-30b3ce234673e3e7a9417ac22449da7f24e4ab2d5bfe20a0c7e35ee7cc42062b",
         "source": "src/embedder/mod.rs",
         "range": {
           "start_line": 8,
@@ -3954,7 +3955,7 @@
           "end_line": 8,
           "end_column": 1
         },
-        "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
         "evidence_kind": "Symbol"
       }
     },
@@ -3971,7 +3972,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-7196be15b3a80d6273da81fa9e875347dcbfbceb0f9f888c7188347db623bfaf",
+        "id": "evidence-67b41a55ba3de490434a3507cc724ab34c8a4bcf19b4dc243ee0df29e5020984",
         "source": "src/embedder/mod.rs",
         "range": {
           "start_line": 13,
@@ -3979,7 +3980,7 @@
           "end_line": 13,
           "end_column": 1
         },
-        "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
         "evidence_kind": "Symbol"
       }
     },
@@ -3996,7 +3997,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-4d08bb8e783e794640bc85bf90a2ee9d2a0abd27d0ef6244cdb878e606201d96",
+        "id": "evidence-0114f4cae51e47d45833784a051aa54efbf5c90153eb8fb799657e13afa6f441",
         "source": "src/embedder/mod.rs",
         "range": {
           "start_line": 59,
@@ -4004,7 +4005,57 @@
           "end_line": 59,
           "end_column": 1
         },
-        "content_hash": "7fc00443b7b1ea8e4fd7ebff0f476b334cb47282afa135387ee0edcf7964edb4",
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
+        "evidence_kind": "Symbol"
+      }
+    },
+    {
+      "id": "symbol-64d401a06b494c0bc9052da1f36ec36b8e46598d0a3f1bfcf81c0db8e6ce803b",
+      "file_id": "file-1ea762f76b96ea9ac67b4ec50f85d0148918096ba54470c0378da263d96a2de6",
+      "name": "LazyEmbedder",
+      "qualified_name": "src/embedder/mod.rs::LazyEmbedder",
+      "kind": "type_item",
+      "range": {
+        "start_line": 76,
+        "start_column": 1,
+        "end_line": 76,
+        "end_column": 1
+      },
+      "evidence": {
+        "id": "evidence-cc4c33ea31b4cc354904e6db0126a64e272cace4511c6e5744c9465c40f2dbc2",
+        "source": "src/embedder/mod.rs",
+        "range": {
+          "start_line": 76,
+          "start_column": 1,
+          "end_line": 76,
+          "end_column": 1
+        },
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
+        "evidence_kind": "Symbol"
+      }
+    },
+    {
+      "id": "symbol-0ae3742c7c1e70a1956d11cf29c61f1d918e29b130b1b7e4ceb20ff2fdb4e2eb",
+      "file_id": "file-1ea762f76b96ea9ac67b4ec50f85d0148918096ba54470c0378da263d96a2de6",
+      "name": "get",
+      "qualified_name": "src/embedder/mod.rs::get",
+      "kind": "function_item",
+      "range": {
+        "start_line": 78,
+        "start_column": 1,
+        "end_line": 78,
+        "end_column": 1
+      },
+      "evidence": {
+        "id": "evidence-e8889fc929e82fd5b27167d96437a17af4daa43c0b8efc6d885f3e1e95094387",
+        "source": "src/embedder/mod.rs",
+        "range": {
+          "start_line": 78,
+          "start_column": 1,
+          "end_line": 78,
+          "end_column": 1
+        },
+        "content_hash": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
         "evidence_kind": "Symbol"
       }
     },
@@ -8871,7 +8922,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-14a6a5118c5751292b4283937feec78d3f0351191ff4a76ec1e072fa083b3fb3",
+        "id": "evidence-51e506e782d2386f273128e4323d0e0ceb108661e2766fd3a0a312ac167a3920",
         "source": "src/main.rs",
         "range": {
           "start_line": 1,
@@ -8879,7 +8930,7 @@
           "end_line": 1,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -8896,7 +8947,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-3ba60e512c0b83f305a0a7beff9e18c782fb0f769fc8d056527765738fd552ce",
+        "id": "evidence-73f79028836d1af07239d8f999e9b04105d12f6191fd35d8b5ea4a9c0ff7023f",
         "source": "src/main.rs",
         "range": {
           "start_line": 3,
@@ -8904,7 +8955,7 @@
           "end_line": 3,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -8921,7 +8972,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-18b8fb9dd3d4fb1cdb4a0a216008c1f573b523c2809ed5ebb13d941effe1dd7d",
+        "id": "evidence-4d0474a21ac2cbe01529c8c31bd1041365f3cd89f89caa48e574a7f6a0d2b8ef",
         "source": "src/main.rs",
         "range": {
           "start_line": 4,
@@ -8929,7 +8980,7 @@
           "end_line": 4,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -8946,7 +8997,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-ef008d8f6660e162c1c965cb3736bdf7d73939532fa46011eda71fd58a6c4402",
+        "id": "evidence-dd82a1b4a1afec3a0ec091f2a96b29ba5e6c43b9d4e3854956bd5a9f941d416d",
         "source": "src/main.rs",
         "range": {
           "start_line": 5,
@@ -8954,7 +9005,7 @@
           "end_line": 5,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -8971,7 +9022,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-18a11391587af690c1553911b61ba912cfb56d94a365095a1a1a029a49db9d1f",
+        "id": "evidence-6ee46b658bd15e56cc128fd3d58a9a7b44c95d55c4c56b905498664c5d55038a",
         "source": "src/main.rs",
         "range": {
           "start_line": 6,
@@ -8979,7 +9030,7 @@
           "end_line": 6,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -8996,7 +9047,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-86f461e795d4306bfe2628ce782f11dfa4a00c5089cc238054f063e19ad9e981",
+        "id": "evidence-b27dea86a6e498283b94597f8a42b056adf4cc41cf9763d1303a8a0ffc6dcbcc",
         "source": "src/main.rs",
         "range": {
           "start_line": 8,
@@ -9004,7 +9055,7 @@
           "end_line": 8,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9021,7 +9072,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b914fafab57cd8615dba4b4436f3c23a90c94f0094baa1ac4d5b5fb4c1b420aa",
+        "id": "evidence-95dd2469ca43ec2826138d5c354fbd582dbc11ac9a9d36021fa290d0ff5724ab",
         "source": "src/main.rs",
         "range": {
           "start_line": 9,
@@ -9029,7 +9080,7 @@
           "end_line": 9,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9046,7 +9097,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-a259ec3b3833045c8bcf97f91306e3ef6ae3844c0659a68691dadb43957c3187",
+        "id": "evidence-c6609e216a36c66786271979fded02a8ebad07f000bdc7b52d2875c4fc96a4e7",
         "source": "src/main.rs",
         "range": {
           "start_line": 10,
@@ -9054,7 +9105,7 @@
           "end_line": 10,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9071,7 +9122,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-4454855b1f8f3dcd78cebde310195af6b7cd105d49162c01a6bd88b53079aa78",
+        "id": "evidence-3c10cec8f74646106cb4ac2add0f27770536102907d04267fcb3c8281477a0d6",
         "source": "src/main.rs",
         "range": {
           "start_line": 11,
@@ -9079,7 +9130,7 @@
           "end_line": 11,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9096,7 +9147,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-a1dbd02ca29d126dece9a9721e9062733cdf50fe19a4b205a7317d2e59a1a6b8",
+        "id": "evidence-48168b2847c33b9ac58220b7f7696a4f704d2beeb410579d3a2d113371d444e7",
         "source": "src/main.rs",
         "range": {
           "start_line": 12,
@@ -9104,7 +9155,7 @@
           "end_line": 12,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9121,7 +9172,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-707aaf41dcca10874086b9c7c656bd8145b3148e8487525bf23f58f4f346241b",
+        "id": "evidence-72e80160e7ea81a1622bda7a9e2076a3cd91eff75ef338f51c0287d02febfb48",
         "source": "src/main.rs",
         "range": {
           "start_line": 13,
@@ -9129,7 +9180,7 @@
           "end_line": 13,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9146,7 +9197,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-79d450d6f35664917338186479a31d8c9b88a59676d265a6d388ff3089dd4c04",
+        "id": "evidence-cc54d84e5108f776ee831530cf76cc3683159d6e6661c78a3860220f5235e90e",
         "source": "src/main.rs",
         "range": {
           "start_line": 14,
@@ -9154,7 +9205,7 @@
           "end_line": 14,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9171,7 +9222,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-05a1242db5090d194100c76a7799b455a1cfae7de8f96739e13dc89c6a9484c6",
+        "id": "evidence-c617fdb32aa8e5218f72e62c6970443044da856012f2daf8f422ac69aeae544e",
         "source": "src/main.rs",
         "range": {
           "start_line": 16,
@@ -9179,7 +9230,7 @@
           "end_line": 16,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9196,7 +9247,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-f39a0cd3834af14dabda246e3821ea5ace13bd3dd96c1924b8fba6fe63105a50",
+        "id": "evidence-ee9974c266367565fb8ef11eeb069aa20a02d65ba024370dcd871ed537ef44cc",
         "source": "src/main.rs",
         "range": {
           "start_line": 18,
@@ -9204,7 +9255,7 @@
           "end_line": 18,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -9221,7 +9272,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b08f60992d1b8da35fdc5dba450c5f7cda9edfc0428e877665a06aae38eaf753",
+        "id": "evidence-51122e721fb1e5298b75845ef4af44f7be91d5d8e9179a07b3b48ce0bb5b07b9",
         "source": "src/main.rs",
         "range": {
           "start_line": 19,
@@ -9229,657 +9280,632 @@
           "end_line": 19,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-60a0c9c2992ad573a3cec0a1870a6513f51633d79591e04269cd101d85b2dedb",
-      "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
-      "name": "embedder::Embedder",
-      "qualified_name": "src/main.rs::embedder::Embedder",
-      "kind": "use_declaration",
-      "range": {
-        "start_line": 20,
-        "start_column": 1,
-        "end_line": 20,
-        "end_column": 1
-      },
-      "evidence": {
-        "id": "evidence-5c16e7fedf1e8a60dd4bee5554589c6589f278b887744da59c5e3be722c37c75",
-        "source": "src/main.rs",
-        "range": {
-          "start_line": 20,
-          "start_column": 1,
-          "end_line": 20,
-          "end_column": 1
-        },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
-        "evidence_kind": "Symbol"
-      }
-    },
-    {
-      "id": "symbol-df68847f8f6cc1f1358f489334300817c2357e7805417c177b9a6564ae7eef0d",
+      "id": "symbol-d528d6aa113cff5644943a90f2bbe74f01b6a889ca9c9d54e1d785e5d41d2c30",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "Cli",
       "qualified_name": "src/main.rs::Cli",
       "kind": "struct_item",
       "range": {
-        "start_line": 32,
+        "start_line": 31,
         "start_column": 1,
-        "end_line": 32,
+        "end_line": 31,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-0dbbc09054b6a4a5f7dbe6dc08d3b81fc6fe7acd812ad4c6599108c08fd755c4",
+        "id": "evidence-6b557c2eb860f32d347e46c72e5605caea6a61ce2964838352122cc165b2366d",
         "source": "src/main.rs",
         "range": {
-          "start_line": 32,
+          "start_line": 31,
           "start_column": 1,
-          "end_line": 32,
+          "end_line": 31,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-0b7ab9f935fcdf58d3be4450afd98ffb61933c3c0a9e9b84d32266976a41c4bb",
+      "id": "symbol-d4f8d81b737b530f21de4da58f92030da5dd857f37e12761104ea17201cd6743",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "Commands",
       "qualified_name": "src/main.rs::Commands",
       "kind": "enum_item",
       "range": {
-        "start_line": 38,
+        "start_line": 37,
         "start_column": 1,
-        "end_line": 38,
+        "end_line": 37,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-d2710a7db97331acabf5621b17aa1071cf3ba56fdee262cfac48892d4ad2e12d",
+        "id": "evidence-6cee60dfb33f9bab8fed2f00c1afebc4812f23b61213ed1b440824d677c2f525",
         "source": "src/main.rs",
         "range": {
-          "start_line": 38,
+          "start_line": 37,
           "start_column": 1,
-          "end_line": 38,
+          "end_line": 37,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-6562989823c7b4ca91888b70c7973b1406bee819cade0fef9fb691f61854b7e2",
+      "id": "symbol-c916fd0566a2c03a122b5759ad3f3ec28639906306641709a28ea026cf3d7ad8",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "WikiCommands",
       "qualified_name": "src/main.rs::WikiCommands",
       "kind": "enum_item",
       "range": {
-        "start_line": 131,
+        "start_line": 130,
         "start_column": 1,
-        "end_line": 131,
+        "end_line": 130,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-0f8983164a54700c55b885979961c785b1f438dac3a9b3d65061e2399d219301",
+        "id": "evidence-fa4b5fca28324bc9ba9032d810157653d3e93f11d9a4aa5fe2c9f91807e6b2fb",
         "source": "src/main.rs",
         "range": {
-          "start_line": 131,
+          "start_line": 130,
           "start_column": 1,
-          "end_line": 131,
+          "end_line": 130,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-957350ff20bf2c72f0e8abadfac38c57ab3367d3f8b3327ba53ad760304e3ce9",
+      "id": "symbol-551e846aa929aa26b4dfac59e41888a2712f4b8eb7159583c79e7cb389d1f2e4",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "main",
       "qualified_name": "src/main.rs::main",
       "kind": "function_item",
       "range": {
-        "start_line": 204,
+        "start_line": 203,
         "start_column": 1,
-        "end_line": 204,
+        "end_line": 203,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b86f6bee52a2517fa6f1a2365bdabf81e06fc350698f4c87a988d71f8bc5c84b",
+        "id": "evidence-635eca3f2f4503a236655325796eba7bc9f118ac3b586e18d42dd73841a92b3e",
         "source": "src/main.rs",
         "range": {
-          "start_line": 204,
+          "start_line": 203,
           "start_column": 1,
-          "end_line": 204,
+          "end_line": 203,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-b4174cbf03bd9b5b881ad23410ea3bea151fab4587993f500a1c71c87007bad7",
+      "id": "symbol-9afe1ebd4ce2dc9531e6bba5078625b45ee0b24d0ab2e7cb614c91563ea484aa",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "cmd_wiki",
       "qualified_name": "src/main.rs::cmd_wiki",
       "kind": "function_item",
       "range": {
-        "start_line": 268,
+        "start_line": 267,
         "start_column": 1,
-        "end_line": 268,
+        "end_line": 267,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-707734979c3f0f44797c6d8f27118aa929af973ef2fcf7b7b4e98cb39f35b7fb",
+        "id": "evidence-5fbbb99300bd30407c95f6a4b289667bda8deb7588d8d31d9bc12db1a75656f8",
         "source": "src/main.rs",
         "range": {
-          "start_line": 268,
+          "start_line": 267,
           "start_column": 1,
-          "end_line": 268,
+          "end_line": 267,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-f9e10cf6d733b7be4f831c908f65c7dc75c7f7bacb93c0c0ce1a200894ef88c9",
+      "id": "symbol-65ed40fbd5ec9dc4e96b11d21d6915416a994396b1d745e26a89d4a702e66c3f",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "configured_wiki_build",
       "qualified_name": "src/main.rs::configured_wiki_build",
       "kind": "function_item",
       "range": {
-        "start_line": 344,
+        "start_line": 343,
         "start_column": 1,
-        "end_line": 344,
+        "end_line": 343,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-bc17418ad3798c891685e5ff1ecf1bed568915d39012bc61d57359ec3ad69075",
+        "id": "evidence-02a927d01de0da5bd310180fd2dd85c289badb0083f7010ff1dd89e86d5e0311",
         "source": "src/main.rs",
         "range": {
-          "start_line": 344,
+          "start_line": 343,
           "start_column": 1,
-          "end_line": 344,
+          "end_line": 343,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-0342354c3213b9e135cd6fbb8f1c1fe1781ae92243820b5cc44a04ef5b99daa6",
+      "id": "symbol-8e0eff3bd87c7f10d8a7d7286d8ee1f66f55f9b00a99b46ad12e38cd3e975431",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "configured_wiki_update",
       "qualified_name": "src/main.rs::configured_wiki_update",
       "kind": "function_item",
       "range": {
-        "start_line": 370,
+        "start_line": 369,
         "start_column": 1,
-        "end_line": 370,
+        "end_line": 369,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-089725cded4ae43276178f8f07f79a832cb0295df67fc99ac1e00121cbff247a",
+        "id": "evidence-588e0ad1ba31b856a1d994f815bec1c4b84171d64f826e24bde3e5037f05ea69",
         "source": "src/main.rs",
         "range": {
-          "start_line": 370,
+          "start_line": 369,
           "start_column": 1,
-          "end_line": 370,
+          "end_line": 369,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-53019553adb3224c4ce0bd75e0b5ce855103397223357e3a7febe42d843a1779",
+      "id": "symbol-100edcf0cba8fbb51d1982be04baae384ac26a9d5705c7f3d6ad4dbe2859fb1f",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "wiki_project_root",
       "qualified_name": "src/main.rs::wiki_project_root",
       "kind": "function_item",
       "range": {
-        "start_line": 397,
+        "start_line": 396,
         "start_column": 1,
-        "end_line": 397,
+        "end_line": 396,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-9b65a54b22b2ddc17928bd8eedfdfae937911811b44f7dba2f18e1d5bf903a56",
+        "id": "evidence-1fd1ca6dc9634ddfd98da89ead3d560b7f8eb46cc36726eb11d460c174ebec2c",
         "source": "src/main.rs",
         "range": {
-          "start_line": 397,
+          "start_line": 396,
           "start_column": 1,
-          "end_line": 397,
+          "end_line": 396,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-bc206a7b4a1bb9fae40d5b7390709aec8c536c4e971c04ad3cab9cc8607a4a0f",
+      "id": "symbol-7d4232af79951b0f9b689e749451959217d62375b08d6524626f3133a13683b8",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "print_wiki_result",
       "qualified_name": "src/main.rs::print_wiki_result",
       "kind": "function_item",
       "range": {
-        "start_line": 410,
+        "start_line": 409,
         "start_column": 1,
-        "end_line": 410,
+        "end_line": 409,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-0780c8463669850a8946435f46240eed55d01f3bba5fc284aa23684bbe872bfb",
+        "id": "evidence-9f1fba065540f541a9873899c76ecc830e3dc0ea0b31ca308a3c938cfb14a546",
         "source": "src/main.rs",
         "range": {
-          "start_line": 410,
+          "start_line": 409,
           "start_column": 1,
-          "end_line": 410,
+          "end_line": 409,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-69b981443c29b55d1ba6899765f9278b06501cf26081f9bee4617c13523120bb",
+      "id": "symbol-a311ff89c2def90ea1bb650fad89bbde8b5e80469218cf32219fedcf42ee428c",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "cmd_serve",
       "qualified_name": "src/main.rs::cmd_serve",
       "kind": "function_item",
       "range": {
-        "start_line": 423,
+        "start_line": 422,
         "start_column": 1,
-        "end_line": 423,
+        "end_line": 422,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-0e00a6e318fdb2c61eebbd3ea6556cbc0a69e0c1082cfb61d96c83a2566213ae",
+        "id": "evidence-8bf99f799174983fd026c67eb08b2ac7014cdaf7681108f1c2867175d185acca",
         "source": "src/main.rs",
         "range": {
-          "start_line": 423,
+          "start_line": 422,
           "start_column": 1,
-          "end_line": 423,
+          "end_line": 422,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-2d6419623506d37a5ca2a171181a41ea0a2641e24a8770ef84432e71dc2f0be9",
+      "id": "symbol-7055e9fdbb8f936d322ba5398a26919ce9f4c455174fb055bc00a3554e75bea0",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "read_bounded_line",
       "qualified_name": "src/main.rs::read_bounded_line",
       "kind": "function_item",
       "range": {
-        "start_line": 620,
+        "start_line": 609,
         "start_column": 1,
-        "end_line": 620,
+        "end_line": 609,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b8c9740a46d4c5d4276b284ceb28d4f70e708764cba25ee20edb28785aa959eb",
+        "id": "evidence-da1173628c9d0a92c593aee7530c55ba614d3d03f69514d659d337f7d8efe9b4",
         "source": "src/main.rs",
         "range": {
-          "start_line": 620,
+          "start_line": 609,
           "start_column": 1,
-          "end_line": 620,
+          "end_line": 609,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-f11d47409bfca998d1e372ce7b79e777cc23763c236ff845753c6def25213ce7",
+      "id": "symbol-85b7927bccc59ddfbfe2fd44ebcf316f83edf6d537e695bf61381aad44617ab2",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "handle_message",
       "qualified_name": "src/main.rs::handle_message",
       "kind": "function_item",
       "range": {
-        "start_line": 665,
+        "start_line": 654,
         "start_column": 1,
-        "end_line": 665,
+        "end_line": 654,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-63e7d9b7af819b67f2fbb7595bbb526c4ff26f30fc13460ce76c535b0a73ec3d",
+        "id": "evidence-f0c1a32974e8111346e5a87fc0fe2427d6ec87122c8f75e0550326aab83b108d",
         "source": "src/main.rs",
         "range": {
-          "start_line": 665,
+          "start_line": 654,
           "start_column": 1,
-          "end_line": 665,
+          "end_line": 654,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-2c11115da3330f668915df04de93eaab65307c076bce0d27756226c947384916",
+      "id": "symbol-1ded285a1f4b0f77fc13eb26c95f54ccc30155e774729bfa7cc66abf0f6b5175",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "handle_initialize",
       "qualified_name": "src/main.rs::handle_initialize",
       "kind": "function_item",
       "range": {
-        "start_line": 714,
+        "start_line": 703,
         "start_column": 1,
-        "end_line": 714,
+        "end_line": 703,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-5f435c37d6a6eea83963658729fb1f8a67524e4f982847353e0313bb68cb060a",
+        "id": "evidence-173f8c2dc762734d7e0d9607447591eaa6cccfdcee4342ed9bd802b60f524fec",
         "source": "src/main.rs",
         "range": {
-          "start_line": 714,
+          "start_line": 703,
           "start_column": 1,
-          "end_line": 714,
+          "end_line": 703,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-f4680ce875ccda3e99dd031e4e47a60a97ee3cbfeb8f5e87cb105f1aebd7a7e7",
+      "id": "symbol-bace3ca1a3c8f833d9c10c3b5cd57f4904a10513136e4d80cbf4357a148910a1",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "handle_tools_list",
       "qualified_name": "src/main.rs::handle_tools_list",
       "kind": "function_item",
       "range": {
-        "start_line": 730,
+        "start_line": 719,
         "start_column": 1,
-        "end_line": 730,
+        "end_line": 719,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-4788d351562513e490b72676516d37e23935ecbfa02b35ba1d78b51cc371c5f5",
+        "id": "evidence-0c7e5ccd32ec47a2066d44ce35da74dff4b72b82017a676c7623f688ae05c1b3",
         "source": "src/main.rs",
         "range": {
-          "start_line": 730,
+          "start_line": 719,
           "start_column": 1,
-          "end_line": 730,
+          "end_line": 719,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-6d54e484fa330ce16357a398d56ec091b58d3643227a019ac33712b63640f38d",
+      "id": "symbol-1fdad21f1da8c74036ae2bf02ec83c1c99fac731577f934a9f85e3aa683eb6a0",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "handle_tools_call",
       "qualified_name": "src/main.rs::handle_tools_call",
       "kind": "function_item",
       "range": {
-        "start_line": 734,
+        "start_line": 723,
         "start_column": 1,
-        "end_line": 734,
+        "end_line": 723,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b2ca24359137d1e58696223934bfed0ada713526acfe429be8f3a64930932492",
+        "id": "evidence-9a1aea6728d40680258f07364345097eb347aaac48a7a286fb5ab66afcf21abb",
         "source": "src/main.rs",
         "range": {
-          "start_line": 734,
+          "start_line": 723,
           "start_column": 1,
-          "end_line": 734,
+          "end_line": 723,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-f65f41dfdc60bd61beee251134b0708353b169865da8c14f01f3df71e2448920",
+      "id": "symbol-5339343e848f7886516feb4d2b10f3f904d110cba23aae2ae8cb7522962de869",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "cmd_install",
       "qualified_name": "src/main.rs::cmd_install",
       "kind": "function_item",
       "range": {
-        "start_line": 788,
+        "start_line": 777,
         "start_column": 1,
-        "end_line": 788,
+        "end_line": 777,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-ee6f01a3795fae44be38e5db3726d6573141b6445eea3285a2a401cc2b1753ec",
+        "id": "evidence-2d12f5561724f89ff1bf66f68cf947921ed237bc5fdc24918db22982ac3c392d",
         "source": "src/main.rs",
         "range": {
-          "start_line": 788,
+          "start_line": 777,
           "start_column": 1,
-          "end_line": 788,
+          "end_line": 777,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-44ef89aa5654e4fe99b713c4343277a2e536dae5d24b852a8da11a9fc720ebd0",
+      "id": "symbol-e09426f91d9f05ad530286689b6696d3c14c7200ebaa2b835eb2da38e91cc5b7",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "current_binary_path",
       "qualified_name": "src/main.rs::current_binary_path",
       "kind": "function_item",
       "range": {
-        "start_line": 811,
+        "start_line": 800,
         "start_column": 1,
-        "end_line": 811,
+        "end_line": 800,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-0f1ea6a0780de5e37f6bfcaa5c17de7539cf79804f7a87e69eec70e2f809c9d5",
+        "id": "evidence-54941726db4566013160c1f2caed80e12c8dbecea0a39e9025e0df63560e6b3a",
         "source": "src/main.rs",
         "range": {
-          "start_line": 811,
+          "start_line": 800,
           "start_column": 1,
-          "end_line": 811,
+          "end_line": 800,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-93b130e2aa28162f775b9e4212d9635b81ac6bd383be24485a1223aa4b1548ae",
+      "id": "symbol-f94ad72b720b4777316d5de19584e3481b49c11350246784d993b8ba135d270e",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "mcp_entry",
       "qualified_name": "src/main.rs::mcp_entry",
       "kind": "function_item",
       "range": {
-        "start_line": 818,
+        "start_line": 807,
         "start_column": 1,
-        "end_line": 818,
+        "end_line": 807,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-5dc3d6137955100fcdfb0c810b39370d8306d2b4b8a3e062b87e877afe0352b5",
+        "id": "evidence-0c3fab99c3e4b0c2d220d3599c2b75d3f02be7d561ff2214164a42624c85114d",
         "source": "src/main.rs",
         "range": {
-          "start_line": 818,
+          "start_line": 807,
           "start_column": 1,
-          "end_line": 818,
+          "end_line": 807,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-7f1fcebaf08b1ed358af26ca8a0559070c0b7d3ca153f3ceae56cea11c99a743",
+      "id": "symbol-e108fb7a22b57d095e91c4514fb8d79fe86265654555b9ad364c643e19b4f181",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "patch_antigravity_config",
       "qualified_name": "src/main.rs::patch_antigravity_config",
       "kind": "function_item",
       "range": {
-        "start_line": 826,
+        "start_line": 815,
         "start_column": 1,
-        "end_line": 826,
+        "end_line": 815,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-ffaf7242b48314f149b51e1d65b1a8e1cc5e58292e40a2a1c5e8f5d140acb12f",
+        "id": "evidence-30a930b61e8bd9633255127e7585e8423efbbc6c88e4097743112b3932fa28e4",
         "source": "src/main.rs",
         "range": {
-          "start_line": 826,
+          "start_line": 815,
           "start_column": 1,
-          "end_line": 826,
+          "end_line": 815,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-945b8090151a8d4e916e44025cec1e7a0601018d8a9c0b77625f13606a81a6c7",
+      "id": "symbol-7c53954cc58ddf1a5bd7b4c57ed7b755f9706a5d3ed71399dc4c008ac706c692",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "patch_claude_config",
       "qualified_name": "src/main.rs::patch_claude_config",
       "kind": "function_item",
       "range": {
-        "start_line": 864,
+        "start_line": 853,
         "start_column": 1,
-        "end_line": 864,
+        "end_line": 853,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-ac9611bee37aab3b5e590eba913b0b99d0d9a18b22e798c0cb2f7921c5be6221",
+        "id": "evidence-60f8e66e8ed312315adb595b0c93f185653505b7a35e70b0d6229efe6431541b",
         "source": "src/main.rs",
         "range": {
-          "start_line": 864,
+          "start_line": 853,
           "start_column": 1,
-          "end_line": 864,
+          "end_line": 853,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-a1ec1767cc02ccbd3ae9b87e0162632b6048ce25c64c576bcdb86a1609006bb3",
+      "id": "symbol-131df1387bac35f6f613286769a6f29a6264cc43ebc00f5f7b6759fcdbf1cb1c",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "patch_mcp_config",
       "qualified_name": "src/main.rs::patch_mcp_config",
       "kind": "function_item",
       "range": {
-        "start_line": 901,
+        "start_line": 890,
         "start_column": 1,
-        "end_line": 901,
+        "end_line": 890,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-068481da86d786db6e6b20e95ffa327702589c7ef3112f46deb2db414a1e0662",
+        "id": "evidence-7cea9827f34f9a91e3b97604be7dbe65f5495bb97078afb94b43398eb5fae996",
         "source": "src/main.rs",
         "range": {
-          "start_line": 901,
+          "start_line": 890,
           "start_column": 1,
-          "end_line": 901,
+          "end_line": 890,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-4478ca2bcc8367ba7b46f63f826dd01cab202a2d1e9835cb5fb0b18bbce500b1",
+      "id": "symbol-fcf6761b158042c939641b24b046db6d0e691bfa46049ed9f49c20755514f8ca",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "init_project_config",
       "qualified_name": "src/main.rs::init_project_config",
       "kind": "function_item",
       "range": {
-        "start_line": 938,
+        "start_line": 927,
         "start_column": 1,
-        "end_line": 938,
+        "end_line": 927,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b227e16070ca54e3ce9d0e68cfda859ed8f56904c8fd6e33bda9fe89d127e74f",
+        "id": "evidence-f3f1c8d010678828f9a17f39ab35b9d789c1166b65d0d827029c8a40a9260b02",
         "source": "src/main.rs",
         "range": {
-          "start_line": 938,
+          "start_line": 927,
           "start_column": 1,
-          "end_line": 938,
+          "end_line": 927,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-29dc4fa640767a770aada2373f78ee4838bfe80d3ba7e59c77f565800e8fff46",
+      "id": "symbol-7740bdb94cd62a59e21019ec40e3cb531a63aa9160fd74d5ba704f6cc1535c35",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "cmd_check",
       "qualified_name": "src/main.rs::cmd_check",
       "kind": "function_item",
       "range": {
-        "start_line": 985,
+        "start_line": 974,
         "start_column": 1,
-        "end_line": 985,
+        "end_line": 974,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-9abb1d90d30bfa4d0ba7765abb3e2f1e0c04053999fbd77aae4c57664e177dd6",
+        "id": "evidence-d192653364203bfbd8de9d7145d8fd4a88fa99bee4d14d3b4ba28bfb2c1b72cb",
         "source": "src/main.rs",
         "range": {
-          "start_line": 985,
+          "start_line": 974,
           "start_column": 1,
-          "end_line": 985,
+          "end_line": 974,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-cf5689aceb617806fb507306cacee328e0dbc8eda901d6ffe3f09a81d0f1cd93",
+      "id": "symbol-82b9ce594aa6de404a64aef50cf63124734b45531c70ccd2a2ad8d3405b61e17",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "cmd_stats",
       "qualified_name": "src/main.rs::cmd_stats",
       "kind": "function_item",
       "range": {
-        "start_line": 1014,
+        "start_line": 1003,
         "start_column": 1,
-        "end_line": 1014,
+        "end_line": 1003,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-1150eaf36ee66a8e5c158e1b6dfbb09a1b4739db19d4ea7e34c2d798c1df243d",
+        "id": "evidence-bbb5cdc5c7a3f34f335a6dd95bf3b40732f01693f58cc2dd2485f5c5f5f1e600",
         "source": "src/main.rs",
         "range": {
-          "start_line": 1014,
+          "start_line": 1003,
           "start_column": 1,
-          "end_line": 1014,
+          "end_line": 1003,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-a752793314e140aea3d202acea80166734cc3676d128c1601d290557817541f3",
+      "id": "symbol-edd900e855cd1a3ba1a80ecfaa2469d561da074454e5338fbd517dbfc37a6c2b",
       "file_id": "file-42cb6807ad74b3e201c5a7ca98b911c5fa08380e942be6e4ac5807f8377f87fc",
       "name": "cmd_dump",
       "qualified_name": "src/main.rs::cmd_dump",
       "kind": "function_item",
       "range": {
-        "start_line": 1096,
+        "start_line": 1085,
         "start_column": 1,
-        "end_line": 1096,
+        "end_line": 1085,
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-dd39b669ad79eaa060794460d9afa4806b009384b149584605a681f930e0de8a",
+        "id": "evidence-2e473c363a5d21ae48a6713326843a263438338791f2913e8043a44bfe973b56",
         "source": "src/main.rs",
         "range": {
-          "start_line": 1096,
+          "start_line": 1085,
           "start_column": 1,
-          "end_line": 1096,
+          "end_line": 1085,
           "end_column": 1
         },
-        "content_hash": "6e59fade9a34917c21a1581ed225757cb2690d26faae632086dedb053d544366",
+        "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
         "evidence_kind": "Symbol"
       }
     },
@@ -14046,7 +14072,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-a16995297d82e799490bf4037e3610444ee6ad9afa1329f76e978eb6cc111726",
+        "id": "evidence-fa4c9ee3e3e9d5a4f55f92d1a58675fa2c70a8525e60dfd9fede9d825583f758",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1,
@@ -14054,7 +14080,7 @@
           "end_line": 1,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14071,7 +14097,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-ab7195267c4415ccdd2b41dd709575a91064fdef983df6d4012ba159cff98130",
+        "id": "evidence-222e5e8d26265ccf7a959feb897fa16d103350ce6bf726b08efe37c15cb8922b",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 2,
@@ -14079,7 +14105,7 @@
           "end_line": 2,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14096,7 +14122,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-852b9b733ee2c1353dd1ca3e87b1cee922923100bccb3a308ddb11bc740af7b4",
+        "id": "evidence-5ff54209458067bfdf33fc5d008a4e3c7909a836e9bc9c1cf17138c030a2ba09",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 3,
@@ -14104,7 +14130,7 @@
           "end_line": 3,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14121,7 +14147,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-4694cebffa7024ddc9357baf80c20217fbd58db9ecc3d16617ae11af5976e8e5",
+        "id": "evidence-2130d625040065e320c1eb5bcb449c7df425977716907922aebec40abfed5f12",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 4,
@@ -14129,7 +14155,7 @@
           "end_line": 4,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14146,7 +14172,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-681ba74450102bdab4356a323116c8d93f6551ce5112e4f91c54e69fccaa8032",
+        "id": "evidence-3e08a92a1c6a179950e32a4d9d7b97742cfeba7e441a5409f8020ec587f6e8e0",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 6,
@@ -14154,7 +14180,7 @@
           "end_line": 6,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14171,7 +14197,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-f38b2ead110318c68b3e57640e7253fe6422d966694b3ca5135eeb1339dd9de8",
+        "id": "evidence-68938a298a58ccadcc009d752fc5dac1f458531ce62bb51381b1e5ed585c8195",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 7,
@@ -14179,15 +14205,15 @@
           "end_line": 7,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
     {
-      "id": "symbol-e6349d35a9da90eece05c36b6abecc924615447b5a00d37f6a179df1273c7dac",
+      "id": "symbol-4ee0944022619b45ba47c6f1751c5e81f8f2b91861e9c0d5e0748bdb90a9d14a",
       "file_id": "file-ab1b15a7b78a0b30a9a6e213dab365fbe42aa1f37609e8d818b459923c0f9280",
-      "name": "crate::embedder::Embedder",
-      "qualified_name": "src/mcp/tools.rs::crate::embedder::Embedder",
+      "name": "crate::embedder::LazyEmbedder",
+      "qualified_name": "src/mcp/tools.rs::crate::embedder::LazyEmbedder",
       "kind": "use_declaration",
       "range": {
         "start_line": 8,
@@ -14196,7 +14222,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-74642a7e4f92cbedaed525c0c4cba7f01f1e7f830089b924f24e65a1fd9a1a5f",
+        "id": "evidence-0a4043cb3c22b02c126718840f3ceca478a27c591aef49ac677edd17d74d202d",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 8,
@@ -14204,7 +14230,7 @@
           "end_line": 8,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14221,7 +14247,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-38819de46c51d7f3c77d927cfb685bc609b21c4a8b75871f8946f535c68156b9",
+        "id": "evidence-c97a6c56351d6ce046bc859e46b1df4f98492a3b8d271ac921f1e0c60a043a86",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 9,
@@ -14229,7 +14255,7 @@
           "end_line": 9,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14246,7 +14272,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-f5fc775ea40c36013a56fb11826aae8a29fe81014f0fa7bd19a906c22a741507",
+        "id": "evidence-8d2c323fb65d6bd6005f1851995cd9dafc8b1278129fe2710e38bafee81c408a",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 10,
@@ -14254,7 +14280,7 @@
           "end_line": 10,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14271,7 +14297,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-5c9f9687c8d62793990c51bad410d3cb679140763eb6959455685a7abf92f2ec",
+        "id": "evidence-5da06049fe166990da827e707ecadf7eece88ea5584c17f3b00778f5f5b9f965",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 11,
@@ -14279,7 +14305,7 @@
           "end_line": 11,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14296,7 +14322,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-4a79aee22d1f4b9f09d2385aaa1eafb356a0b8673354f7178543e2fd57a5fad7",
+        "id": "evidence-110ab2d26265897537ac26bb57b2867fe17904e36b79454f4d71f20e11dbe74e",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 14,
@@ -14304,7 +14330,7 @@
           "end_line": 14,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14321,7 +14347,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b43605246ee7fb795708db37827bdad3971c0b80686d0462a973dc3eb5163e89",
+        "id": "evidence-116b9d52cb8a5cf5004d13b8c291b98b579bf2d1ffe1b7a7d11f7c5a98466292",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 17,
@@ -14329,7 +14355,7 @@
           "end_line": 17,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14346,7 +14372,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-34c3d0583c06fd2b19791b070073b6e16b95ce67ff71c9835b92cdc685aa42f0",
+        "id": "evidence-981389b63846b8ef9cbf8dcc20103b9daf79ea49d2a48f5e3d01c20714b1828e",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 20,
@@ -14354,7 +14380,7 @@
           "end_line": 20,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14371,7 +14397,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-a5a594cf7106502211d25f8648e6bcf06c0a06d0188fdda50a776596847c9a43",
+        "id": "evidence-c6c5a4bea48e68a50093901c5e39e732fec2eff4e4c8215d641d33d750d58133",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 26,
@@ -14379,7 +14405,7 @@
           "end_line": 26,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14396,7 +14422,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-debe1521fd6f8ed4010d1cda993bcaab52237f523cca827b84131a56a8f8e8d0",
+        "id": "evidence-80126d3cf1f1f28e684923602181c274644b9e0b3aba2b64c221be62f524558b",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 295,
@@ -14404,7 +14430,7 @@
           "end_line": 295,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14421,7 +14447,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-7b33ab6be175d84ba43624633fc022c13a4c1a7d3b17c736876ab248a1c0f54f",
+        "id": "evidence-4ca331af33ef92dce0f42b909a111d3f2cbfb78e5c0035273a1de62eeb60e0af",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 336,
@@ -14429,7 +14455,7 @@
           "end_line": 336,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14446,7 +14472,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-1ab06bbafefb47238dd233059b4a001d61cf347e2a54f2aeb237cc3c3d8beaeb",
+        "id": "evidence-e55d0ac81d33328f6bd293d123919ae6e95487f87cdba5955ba8b47ca3c0c9b3",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 484,
@@ -14454,7 +14480,7 @@
           "end_line": 484,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14471,7 +14497,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-031e4fbea07023cdd0aad7ebb9c18286d69e0217119e7c61a61ef819660b3d59",
+        "id": "evidence-86e5f96929779ea123c10cbb1d548126ba16b04a1d416a6be96cdabda354db94",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 618,
@@ -14479,7 +14505,7 @@
           "end_line": 618,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14496,7 +14522,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-9d3d9b81bd10ca47e0de405102f7bbe72a24ab5312299a4c6ef37d2304847ef9",
+        "id": "evidence-c28eddc964d18db77cc8b9e74e870b0414821daa9077f87d36b740df1408af6f",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 660,
@@ -14504,7 +14530,7 @@
           "end_line": 660,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14521,7 +14547,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-3b05c2eddbeb348a22deb9e1d4e971078085522abcf6b5a832a9d591e7443a68",
+        "id": "evidence-b3eb090a31fd7f6b54007ffac55d7574872b354caa9fda1a32d4331a4e409f7e",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 718,
@@ -14529,7 +14555,7 @@
           "end_line": 718,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14546,7 +14572,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-fc49586546a2ab5fc28e53121ed7748d5e5d250dc54fc3999a918da05d735898",
+        "id": "evidence-9585a4045987315b5b678d9fb538f12d38a5e91aed4eaabb36410d471f84794b",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 757,
@@ -14554,7 +14580,7 @@
           "end_line": 757,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14571,7 +14597,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-292bffafe12d90628cdea42bda5cc098ee49c4bedc4a45b2d6d34b61d44b2e8a",
+        "id": "evidence-646d7590777c3ea4fbbb3b6a862fa16b416fd821f40c55d5c87f9542ab006694",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 800,
@@ -14579,7 +14605,7 @@
           "end_line": 800,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14596,7 +14622,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-374d9a18c782228ee1c26072e151d7e7d49fa8bda5b12cacb0ec0a0d879ec683",
+        "id": "evidence-d8a06bce1cd3a7eb779d7eeec7610a1c8226bb8fae21112612f9110a3ca6ab31",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 816,
@@ -14604,7 +14630,7 @@
           "end_line": 816,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14621,7 +14647,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-3b2a7fbf40f4bc648d7661c68f7a98bec0f14582d9d525f169c6497fa8d3f7df",
+        "id": "evidence-02ec2a662e8f7aea2a1b62c12262db0483538e4c607b386349b22b20dac05cd4",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 864,
@@ -14629,7 +14655,7 @@
           "end_line": 864,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14646,7 +14672,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-dc2d68d4fdacd4cdea06f05f518ea484eff845c8eeb61d1a21fe44dd283bd030",
+        "id": "evidence-995b43c4ce7bd1ba03ff146837604824fdd5b2bfd82c8c64d318a029672f206f",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 910,
@@ -14654,7 +14680,7 @@
           "end_line": 910,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14671,7 +14697,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-d3e1f6d482f7217fa5fee758e23e08510f8e348f6111e26613d93579d32e3e05",
+        "id": "evidence-421be1b8d1d490bd2938fe935530feec8aa0d6bd3b65b7d895d636b155365f61",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 942,
@@ -14679,7 +14705,7 @@
           "end_line": 942,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14696,7 +14722,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-9f3ef57ccaa2728ff9daa309ee11b2ede288cbfc45fd606c501106b93c38149f",
+        "id": "evidence-b3bf3765c78d761093884d1f5a970e44d12b87b45df43998c99dc2441f7b7db3",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 975,
@@ -14704,7 +14730,7 @@
           "end_line": 975,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14721,7 +14747,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-8930b25c89c408d5219385ad2a0f22c71558231c8e390f9c2ca0bf80ce9f11ca",
+        "id": "evidence-c6132cf69cfca929696ad05dbaca92e7e4a22a70fcc1c862f311a86bfbd803ec",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 979,
@@ -14729,7 +14755,7 @@
           "end_line": 979,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14746,7 +14772,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-3f6474d128e7cc2357d8b9a63d24eb144b51925993fadae8c57275b3b4421423",
+        "id": "evidence-285e8cef26ba80184743e85844294f2dc5ec74950798d60da1bb735adaf4e2e0",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1032,
@@ -14754,7 +14780,7 @@
           "end_line": 1032,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14771,7 +14797,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-54bca85bec0c4a55da986d33b0d403ac85edf077216cde918ec36e917f4daa9b",
+        "id": "evidence-7d956c8e8a09c8f4045196e93a7b3cf673e6ae172f431602cd6492477bd1e2a3",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1109,
@@ -14779,7 +14805,7 @@
           "end_line": 1109,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14796,7 +14822,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-bf17e01d1976ebd175ea2ba0273842f1374d3ac752a22c7cde2ccd3b462bed98",
+        "id": "evidence-879b8b847c87dfc4b992e0f037587024afd6e8e6fa8012e1ffe67894fab10716",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1144,
@@ -14804,7 +14830,7 @@
           "end_line": 1144,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14821,7 +14847,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-6c4528d36a4978f56a2d0769fb23959447d8358e3ddaf148aa9b293e07ae0607",
+        "id": "evidence-092fccf419436540d6d95c5a64fcb441b5ea297dd42d9be2512dfbfc1cab57e8",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1208,
@@ -14829,7 +14855,7 @@
           "end_line": 1208,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14846,7 +14872,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-2661d77ee32f036fe5b222b1da6266f59fa0e2bfbf1f9a4f8f73e4b0508e9af9",
+        "id": "evidence-8634d2d2c251fcf0f647e990ed1780982cbc66482b0cba7d3990d7c32459ea5a",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1279,
@@ -14854,7 +14880,7 @@
           "end_line": 1279,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14871,7 +14897,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-dc017090b08080543e26ec50291c5564e027f3c42cac6b61f2c1c47dba1b7723",
+        "id": "evidence-cba22d0612a86e4fd2ebe2a15c9a4505a242fe29d4a96c3c2745c76c88c215b6",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1298,
@@ -14879,7 +14905,7 @@
           "end_line": 1298,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14896,7 +14922,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-937e590b3c26edf1605effa33273958aa6ff95512a0242909e1db50e80d50473",
+        "id": "evidence-f438b0b8d96d62199689e586cf644dd4c57e4819d13cf19fc34a47b2407dbfbd",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1305,
@@ -14904,7 +14930,7 @@
           "end_line": 1305,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14921,7 +14947,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-4bd8a0ebd0aa946fb14be37064a4e7d0a508a5de3b3d4705c2e410a73d68961a",
+        "id": "evidence-d706033bca099682370a164410e918dc057c3987f71a20c7d4fed82dc8981afe",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1317,
@@ -14929,7 +14955,7 @@
           "end_line": 1317,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14946,7 +14972,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-69e52299d7f8cc29904e281ee63263d8a7fdf8ca885510966a98368e64395a9c",
+        "id": "evidence-bf39a05a993d4a7d8b36075d0c6f7267ad4a6af69387e315f6662b6c08f065aa",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1357,
@@ -14954,7 +14980,7 @@
           "end_line": 1357,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14971,7 +14997,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-f7a2a797f5d7874e9332ede236fc840dc9cf4eefcbc53cbb48da6287c148289b",
+        "id": "evidence-0f20cdd40fdfb56b14c2442aed54e1be1d5a7012a9b3af8866e057a98b298525",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1399,
@@ -14979,7 +15005,7 @@
           "end_line": 1399,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -14996,7 +15022,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-009b4ba2ce740bed63fa0a87092e163dd7e5225e2f1f107a8e303531d540cd90",
+        "id": "evidence-1417be8c02da45706bb818eeb247c7eb7a1b7e85df0beeafeb7a272925b6326c",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1435,
@@ -15004,7 +15030,7 @@
           "end_line": 1435,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -15021,7 +15047,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-cfbeba7c018aa4c84c4530778360955559b2e9b3493283222e4de7a03ff6f17a",
+        "id": "evidence-08eff7625c6959e2cc25be4e84de086b415b84562605d5bce4978184e19b2224",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1472,
@@ -15029,7 +15055,7 @@
           "end_line": 1472,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -15046,7 +15072,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-04415dada100ae387f10ab29362beeb363b78d7988b4567b1e3b9b4b36fb5a05",
+        "id": "evidence-8a1d47e84e390057acf259af20f5f365d06c9abbed30f1f0b5dbf43da7ba31aa",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1490,
@@ -15054,7 +15080,7 @@
           "end_line": 1490,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -15071,7 +15097,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-6ca9a04ea598f606834a2d7e9c20dea9ce8c8de874338c870258c7b437ab54b2",
+        "id": "evidence-b41ad36583cdc312e43fec92bad873ca5949730c39fc1c2c9a6208198f67dbe3",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1511,
@@ -15079,7 +15105,7 @@
           "end_line": 1511,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -15096,7 +15122,7 @@
         "end_column": 1
       },
       "evidence": {
-        "id": "evidence-b66ddb3e6af8871d7c77cd71d3014472867609d147d2b4ce0ca025049f9ff386",
+        "id": "evidence-db7517f0ecc7686dd62561dbe31bc6aa28c83b869cdc96188d9a1a6128e1ae9a",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1524,
@@ -15104,7 +15130,7 @@
           "end_line": 1524,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Symbol"
       }
     },
@@ -22477,7 +22503,7 @@
       "to_file_id": "file-1ea762f76b96ea9ac67b4ec50f85d0148918096ba54470c0378da263d96a2de6",
       "kind": "rust_use",
       "evidence": {
-        "id": "evidence-54f68fd461af5ab28bd0140bbe31cd59d29d5be0de558e3c2f9533b80cafc8e9",
+        "id": "evidence-f261e5f0a9d1afd0475e4dc8f685eeb13e82dea2a2e66aa0e2a46c01ddd05307",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 8,
@@ -22485,7 +22511,7 @@
           "end_line": 8,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Dependency"
       }
     },
@@ -22495,7 +22521,7 @@
       "to_file_id": "file-23af5356f6001cd3993cd3c801fb7716ea02d1e504081b9fb569332db6107e80",
       "kind": "rust_use",
       "evidence": {
-        "id": "evidence-16ba932a0b8b2e1fe10568209a199b6b521198adfc617d2f7637ce04bb0165b2",
+        "id": "evidence-e814c8dfeea0d266d707baf62fe81ae943cbfe733ec12caadb8e83997d4ff584",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 11,
@@ -22503,7 +22529,7 @@
           "end_line": 11,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Dependency"
       }
     },
@@ -22513,7 +22539,7 @@
       "to_file_id": "file-3b1050bb73921c3720f2d234aae391fc374237ac6635ba0fe0d856cc0375e05b",
       "kind": "rust_use",
       "evidence": {
-        "id": "evidence-2d630a8accb9ab6efe8a070fc00c8dadb8f201659735328ffba60056b007b3b5",
+        "id": "evidence-c5622bb71087c874780b471334c339543d4d809d7361f783f4a1aab762a24108",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 1,
@@ -22521,7 +22547,7 @@
           "end_line": 1,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Dependency"
       }
     },
@@ -22531,7 +22557,7 @@
       "to_file_id": "file-5ea0d3c4c9b129c49caf160992fb24d32b5f93d4808d4e79a3375cdd24cba513",
       "kind": "rust_use",
       "evidence": {
-        "id": "evidence-f53e147dd59136dc1f065ec3bff80c8bf86d096b2fb28b0d3b5fccb1c315816b",
+        "id": "evidence-ab19a39329f8a072a6d6fba87d6a4abb96432ab9081412a654fdb843f2b0e710",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 9,
@@ -22539,7 +22565,7 @@
           "end_line": 9,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Dependency"
       }
     },
@@ -22549,7 +22575,7 @@
       "to_file_id": "file-64e0d2227dcfb734bb7a416cfa05956941fe4733aebf29f95713d0b72712331a",
       "kind": "rust_use",
       "evidence": {
-        "id": "evidence-18404683a63afeea15347b3575b02b77a5f0cc64cba396721dbbf4e6298c9f19",
+        "id": "evidence-4165d8e481e07af6f5e2e15ec372bbf675383bfeb1c12f5b4fe3525f7b7a3781",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 10,
@@ -22557,7 +22583,7 @@
           "end_line": 10,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Dependency"
       }
     },
@@ -22567,7 +22593,7 @@
       "to_file_id": "file-b0ba3e54b6f5ef1fa6aed8075e352a68fda66067fbafa8421042a2347801338a",
       "kind": "rust_use",
       "evidence": {
-        "id": "evidence-9c8dcf06605d51041914f220cf950699561927b924736d074daa18b7cc2ba0ff",
+        "id": "evidence-bce49bd30072c726361f3724d5cdd84cb8b3025743778a0565240d1b96ed237a",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 6,
@@ -22575,7 +22601,7 @@
           "end_line": 6,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Dependency"
       }
     },
@@ -22585,7 +22611,7 @@
       "to_file_id": "file-e9741181f28cc836cabf59de4e08abad911f880a23a4dc3ac0149de7452d5114",
       "kind": "rust_use",
       "evidence": {
-        "id": "evidence-8d8482f1e8c5877a5aa91f025b0f83a16ad6bf9a2e9135b38bb735ce43cbc950",
+        "id": "evidence-08ca532cd47b067c1d54e8351f19373700ca683956d6495bb4acc677281387d1",
         "source": "src/mcp/tools.rs",
         "range": {
           "start_line": 7,
@@ -22593,7 +22619,7 @@
           "end_line": 7,
           "end_column": 1
         },
-        "content_hash": "a2ccb02459ed65020b0825decfba08f11f6efa62b67a997ffc4f44e8175c1a06",
+        "content_hash": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
         "evidence_kind": "Dependency"
       }
     },
