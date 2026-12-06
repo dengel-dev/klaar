@@ -12,6 +12,7 @@ klaar_version: '1.0.0'
 - Source-backed evidence `evidence-0343c3150b863d680873debe8103854b15568595acede88c2a4161161abc549d` is available.
 - Source-backed evidence `evidence-051b252a6366d6effb03637c72e94a3edbd4eaefeaf6e50b64ac83c43e03ac92` is available.
 - Source-backed evidence `evidence-06119225d06338a67f59e990bb43a33d03f360afc5c40f16e4e2837d4e399f1d` is available.
+- Source-backed evidence `evidence-08ca532cd47b067c1d54e8351f19373700ca683956d6495bb4acc677281387d1` is available.
 - Source-backed evidence `evidence-0be608f3d683b84c1bcbb4e64ece68633cdd7a9a0527f2879c3b06aba1be9f3e` is available.
 - Source-backed evidence `evidence-0c2d9d50615068cc6e0efd15d543017e55c95d84d6105702b8bc21547bc11e2e` is available.
 - Source-backed evidence `evidence-0cacc4105f5382910f29fd9bf9f6cfb31b61d1c050a31c257ff9db387c45e862` is available.
@@ -19,8 +20,6 @@ klaar_version: '1.0.0'
 - Source-backed evidence `evidence-13307b3c9088cd4d6e6d14a2fe524c8403e4860bcd9da954d8c57087de0b590c` is available.
 - Source-backed evidence `evidence-13db296bf7c43c4292f441c8db5f4d71726f35e61aea40a39c123564d03b376a` is available.
 - Source-backed evidence `evidence-150f28264bdfaf1535fe3a0fc7498ff6d5a61300759e8cb7cece50a9cecc3d6c` is available.
-- Source-backed evidence `evidence-16ba932a0b8b2e1fe10568209a199b6b521198adfc617d2f7637ce04bb0165b2` is available.
-- Source-backed evidence `evidence-18404683a63afeea15347b3575b02b77a5f0cc64cba396721dbbf4e6298c9f19` is available.
 - Source-backed evidence `evidence-1eb41993b5bcc6c8ac7eb4a340fc6b7f0ca816f5d60df779e3c5f472d0104d2d` is available.
 - Source-backed evidence `evidence-1f390351de6e3902fa53ffe30cb4906df25ec731ae3491df0861d154a4421205` is available.
 - Source-backed evidence `evidence-1f75f786b56aae2f6b402906cc85cf73fc1a9ba7466db62b1e2fa5fa428c26a7` is available.
@@ -28,7 +27,6 @@ klaar_version: '1.0.0'
 - Source-backed evidence `evidence-2a11e8d7c89a32084500bf682cbf3cbe75f995ca4578beab453f049fe756367e` is available.
 - Source-backed evidence `evidence-2b1a6f88c04e802a47448deaacad81b934d952be7f0cb59dabd8fc2ddac4d7a8` is available.
 - Source-backed evidence `evidence-2cf87e9c9f9bcff204e3b5b42e4281021b4386a79dfe5c8feade243f1dc6dcc3` is available.
-- Source-backed evidence `evidence-2d630a8accb9ab6efe8a070fc00c8dadb8f201659735328ffba60056b007b3b5` is available.
 - Source-backed evidence `evidence-32cdeac1b511905c6e231cc4e5c67ab9f69083e6a5043c38624009feff358f2f` is available.
 - Source-backed evidence `evidence-33104ff634e6f12bb771896c670505f6f190c1738ea23b7c3f611a7241a27e67` is available.
 - Source-backed evidence `evidence-36dd4a4adafa65adf445930b49aa0bba9a46a5a242a49d70337581d89b52263c` is available.
@@ -37,6 +35,7 @@ klaar_version: '1.0.0'
 - Source-backed evidence `evidence-3c126e37116ca3b089b1654078083d8879d45ec54b8ef308ae5fd9d72d503dde` is available.
 - Source-backed evidence `evidence-3e8cbb6245362c569bde0539b4fa45caafa9b29cd2acf2719b2aba9edacfc55f` is available.
 - Source-backed evidence `evidence-40919adb0be92e4c7fd939fd2626d9ada3bb0ae9e253837f51933ba42b2e8d17` is available.
+- Source-backed evidence `evidence-4165d8e481e07af6f5e2e15ec372bbf675383bfeb1c12f5b4fe3525f7b7a3781` is available.
 - Source-backed evidence `evidence-41cf935f7115d7e1f0c7c1f118044f51ccbf82c4b2359c4f6eaaa70113207d16` is available.
 - Source-backed evidence `evidence-430fd915c79c8fa9570551a32c5689e449ad7b87b8e47c8ff1300980d5e0ba3e` is available.
 - Source-backed evidence `evidence-4381d88734d87a454fe8d0d648dc82ab38340a4150943a9dbe5e839fe789b7ee` is available.
@@ -54,7 +53,6 @@ klaar_version: '1.0.0'
 - Source-backed evidence `evidence-53ea41672a09b6f85d09565b2e5540ed1000cc9951dce46cddd2df1ca8bf4326` is available.
 - Source-backed evidence `evidence-54330b7db7758bd923c33a080143b63175c869b8e9ac265551810d30e8486ec8` is available.
 - Source-backed evidence `evidence-548b09bfc45959e4d15b1f9f7ae9da5988c4fde091cd30774fd57f5c72bc8972` is available.
-- Source-backed evidence `evidence-54f68fd461af5ab28bd0140bbe31cd59d29d5be0de558e3c2f9533b80cafc8e9` is available.
 - Source-backed evidence `evidence-5762b6668741686705be8bd4500ce02a9857b989786ea735fe3a979b2b7930dd` is available.
 - Source-backed evidence `evidence-5817ac3623a5b2b7b2a1bc53f0c9037d0d103264ef18ff9b1bc4bc523fccfa80` is available.
 - Source-backed evidence `evidence-5a2025ea75cf2d940160db2bb81fd65544c163aee9a8ff09719afca02f2e94b5` is available.
@@ -71,6 +69,8 @@ klaar_version: '1.0.0'
 - Source-backed evidence `evidence-787737e46c500aeb62b21e55ce5b74f9e16c7c2475fdb4b75749d8be32473249` is available.
 - Source-backed evidence `evidence-7918aa2fa80336e1688dabcdba08e69de0a6be5089d899bbb5757fbf74ae0ea4` is available.
 - Source-backed evidence `evidence-79fc40f6bc30e93081554d55da86d293c4cdbc8d9f26164fe5ea633ad3f892e8` is available.
+- Source-backed evidence `evidence-7c6353b0e89c0115a16c7ef235bdafe327c487b4800b0e2f55e9afb35856300e` is available.
+- Source-backed evidence `evidence-7e5b75ada852b3229a147c9e3b9ebdec67c7678567d0fea7abb04da068c6fdc3` is available.
 
 ## Evidence
 
@@ -79,6 +79,7 @@ klaar_version: '1.0.0'
 - `evidence-0343c3150b863d680873debe8103854b15568595acede88c2a4161161abc549d`: `src/wiki/check.rs`
 - `evidence-051b252a6366d6effb03637c72e94a3edbd4eaefeaf6e50b64ac83c43e03ac92`: `src/tools/mod.rs`
 - `evidence-06119225d06338a67f59e990bb43a33d03f360afc5c40f16e4e2837d4e399f1d`: `src/wiki/evidence.rs`
+- `evidence-08ca532cd47b067c1d54e8351f19373700ca683956d6495bb4acc677281387d1`: `src/mcp/tools.rs`
 - `evidence-0be608f3d683b84c1bcbb4e64ece68633cdd7a9a0527f2879c3b06aba1be9f3e`: `src/wiki/evidence.rs`
 - `evidence-0c2d9d50615068cc6e0efd15d543017e55c95d84d6105702b8bc21547bc11e2e`: `tests/fixtures/wiki/shared-dependency/baseline/src/index.ts`
 - `evidence-0cacc4105f5382910f29fd9bf9f6cfb31b61d1c050a31c257ff9db387c45e862`: `src/tools/read.rs`
@@ -86,8 +87,6 @@ klaar_version: '1.0.0'
 - `evidence-13307b3c9088cd4d6e6d14a2fe524c8403e4860bcd9da954d8c57087de0b590c`: `src/lib.rs`
 - `evidence-13db296bf7c43c4292f441c8db5f4d71726f35e61aea40a39c123564d03b376a`: `src/wiki/check.rs`
 - `evidence-150f28264bdfaf1535fe3a0fc7498ff6d5a61300759e8cb7cece50a9cecc3d6c`: `tests/fixtures/wiki/rename-delete/baseline/src/lib.rs`
-- `evidence-16ba932a0b8b2e1fe10568209a199b6b521198adfc617d2f7637ce04bb0165b2`: `src/mcp/tools.rs`
-- `evidence-18404683a63afeea15347b3575b02b77a5f0cc64cba396721dbbf4e6298c9f19`: `src/mcp/tools.rs`
 - `evidence-1eb41993b5bcc6c8ac7eb4a340fc6b7f0ca816f5d60df779e3c5f472d0104d2d`: `src/wiki/state.rs`
 - `evidence-1f390351de6e3902fa53ffe30cb4906df25ec731ae3491df0861d154a4421205`: `src/wiki/mod.rs`
 - `evidence-1f75f786b56aae2f6b402906cc85cf73fc1a9ba7466db62b1e2fa5fa428c26a7`: `src/lib.rs`
@@ -95,7 +94,6 @@ klaar_version: '1.0.0'
 - `evidence-2a11e8d7c89a32084500bf682cbf3cbe75f995ca4578beab453f049fe756367e`: `src/wiki/update.rs`
 - `evidence-2b1a6f88c04e802a47448deaacad81b934d952be7f0cb59dabd8fc2ddac4d7a8`: `src/wiki/compiler.rs`
 - `evidence-2cf87e9c9f9bcff204e3b5b42e4281021b4386a79dfe5c8feade243f1dc6dcc3`: `tests/fixtures/wiki/mixed-monorepo/packages/api/src/server.ts`
-- `evidence-2d630a8accb9ab6efe8a070fc00c8dadb8f201659735328ffba60056b007b3b5`: `src/mcp/tools.rs`
 - `evidence-32cdeac1b511905c6e231cc4e5c67ab9f69083e6a5043c38624009feff358f2f`: `src/wiki/check.rs`
 - `evidence-33104ff634e6f12bb771896c670505f6f190c1738ea23b7c3f611a7241a27e67`: `src/cache/watcher.rs`
 - `evidence-36dd4a4adafa65adf445930b49aa0bba9a46a5a242a49d70337581d89b52263c`: `src/wiki/realm.rs`
@@ -104,6 +102,7 @@ klaar_version: '1.0.0'
 - `evidence-3c126e37116ca3b089b1654078083d8879d45ec54b8ef308ae5fd9d72d503dde`: `src/wiki/evidence.rs`
 - `evidence-3e8cbb6245362c569bde0539b4fa45caafa9b29cd2acf2719b2aba9edacfc55f`: `tests/fixtures/wiki/shared-dependency/updated/src/api.ts`
 - `evidence-40919adb0be92e4c7fd939fd2626d9ada3bb0ae9e253837f51933ba42b2e8d17`: `src/wiki/mod.rs`
+- `evidence-4165d8e481e07af6f5e2e15ec372bbf675383bfeb1c12f5b4fe3525f7b7a3781`: `src/mcp/tools.rs`
 - `evidence-41cf935f7115d7e1f0c7c1f118044f51ccbf82c4b2359c4f6eaaa70113207d16`: `src/wiki/update.rs`
 - `evidence-430fd915c79c8fa9570551a32c5689e449ad7b87b8e47c8ff1300980d5e0ba3e`: `src/wiki/mod.rs`
 - `evidence-4381d88734d87a454fe8d0d648dc82ab38340a4150943a9dbe5e839fe789b7ee`: `src/wiki/mod.rs`
@@ -121,7 +120,6 @@ klaar_version: '1.0.0'
 - `evidence-53ea41672a09b6f85d09565b2e5540ed1000cc9951dce46cddd2df1ca8bf4326`: `tests/fixtures/wiki/shared-dependency/updated/src/index.ts`
 - `evidence-54330b7db7758bd923c33a080143b63175c869b8e9ac265551810d30e8486ec8`: `src/wiki/mod.rs`
 - `evidence-548b09bfc45959e4d15b1f9f7ae9da5988c4fde091cd30774fd57f5c72bc8972`: `src/wiki/check.rs`
-- `evidence-54f68fd461af5ab28bd0140bbe31cd59d29d5be0de558e3c2f9533b80cafc8e9`: `src/mcp/tools.rs`
 - `evidence-5762b6668741686705be8bd4500ce02a9857b989786ea735fe3a979b2b7930dd`: `tests/fixtures/wiki/rename-delete/baseline/src/lib.rs`
 - `evidence-5817ac3623a5b2b7b2a1bc53f0c9037d0d103264ef18ff9b1bc4bc523fccfa80`: `src/wiki/compiler.rs`
 - `evidence-5a2025ea75cf2d940160db2bb81fd65544c163aee9a8ff09719afca02f2e94b5`: `src/wiki/build.rs`
@@ -138,3 +136,5 @@ klaar_version: '1.0.0'
 - `evidence-787737e46c500aeb62b21e55ce5b74f9e16c7c2475fdb4b75749d8be32473249`: `src/wiki/build.rs`
 - `evidence-7918aa2fa80336e1688dabcdba08e69de0a6be5089d899bbb5757fbf74ae0ea4`: `src/wiki/build.rs`
 - `evidence-79fc40f6bc30e93081554d55da86d293c4cdbc8d9f26164fe5ea633ad3f892e8`: `src/wiki/viewer.rs`
+- `evidence-7c6353b0e89c0115a16c7ef235bdafe327c487b4800b0e2f55e9afb35856300e`: `src/tools/index.rs`
+- `evidence-7e5b75ada852b3229a147c9e3b9ebdec67c7678567d0fea7abb04da068c6fdc3`: `tests/fixtures/wiki/rust-basic/src/lib.rs`

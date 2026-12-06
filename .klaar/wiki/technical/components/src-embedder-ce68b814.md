@@ -7,8 +7,8 @@ repository_id: 'repository-056d4bfb1ee07a42cc3483a1be79ee4aac9eabf9655f7d0dbeec9
 klaar_version: '1.0.0'
 ---
 
-- Source-backed evidence `evidence-3a1b244d1e96151e1a6128c651c79cf2e201a82eda02a9dd11ab0401f7438187` is available.
+- Source-backed evidence `evidence-be62eeffcb90e58688c31dc37aa2b7f8b8edfd0d7f09ea63aef9fcc358857d92` is available.
 
 ## Evidence
 
-- `evidence-3a1b244d1e96151e1a6128c651c79cf2e201a82eda02a9dd11ab0401f7438187`: `src/embedder/mod.rs`
+- `evidence-be62eeffcb90e58688c31dc37aa2b7f8b8edfd0d7f09ea63aef9fcc358857d92`: `src/embedder/mod.rs`
