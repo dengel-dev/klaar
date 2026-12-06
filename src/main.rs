@@ -17,7 +17,6 @@ use config::GlobalConfig;
 
 const MCP_PROTOCOL_VERSION: &str = "2024-11-05";
 const MAX_RPC_MESSAGE_BYTES: usize = 1024 * 1024;
-use embedder::Embedder;
 
 // ---------------------------------------------------------------------------
 // CLI definition
@@ -505,18 +504,8 @@ async fn cmd_serve() -> Result<()> {
         }
     });
 
-    // Lazy-load the embedding model in the background
-    let embedder = Arc::new(tokio::sync::RwLock::new(None));
-    let embedder_clone = embedder.clone();
-    tokio::spawn(async move {
-        // CPU-bound model parsing happens blocking
-        if let Some(e) = tokio::task::spawn_blocking(Embedder::try_init)
-            .await
-            .unwrap_or(None)
-        {
-            *embedder_clone.write().await = Some(Arc::new(e));
-        }
-    });
+    // The embedding model loads on the first store_memory / recall_memory call.
+    let embedder = Arc::new(embedder::LazyEmbedder::new());
 
     // R6-L2: Background purge of stale co_changes and ROI entries every 6 hours
     {
@@ -666,7 +655,7 @@ async fn handle_message(
     raw: &str,
     db: &Arc<db::KlaarDb>,
     config: &Arc<GlobalConfig>,
-    embedder: &Arc<tokio::sync::RwLock<Option<Arc<Embedder>>>>,
+    embedder: &Arc<embedder::LazyEmbedder>,
     cache: &Arc<cache::SearchCache>,
     watcher: &Arc<tokio::sync::Mutex<cache::watcher::FileWatcher>>,
 ) -> Option<Value> {
@@ -736,7 +725,7 @@ async fn handle_tools_call(
     params: &Value,
     db: &Arc<db::KlaarDb>,
     config: &Arc<GlobalConfig>,
-    embedder: &Arc<tokio::sync::RwLock<Option<Arc<Embedder>>>>,
+    embedder: &Arc<embedder::LazyEmbedder>,
     cache: &Arc<cache::SearchCache>,
     watcher: &Arc<tokio::sync::Mutex<cache::watcher::FileWatcher>>,
 ) -> mcp::RpcResponse {

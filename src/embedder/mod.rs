@@ -69,3 +69,21 @@ impl Embedder {
         anyhow::bail!("Semantic search is disabled in this build.")
     }
 }
+
+/// The model, loaded on first use: it holds ~320 MB and most sessions never
+/// store or recall a memory. A failed load is remembered, so later calls fall
+/// back to BM25 without trying again.
+pub type LazyEmbedder = tokio::sync::OnceCell<Option<std::sync::Arc<Embedder>>>;
+
+pub async fn get(cell: &LazyEmbedder) -> Option<std::sync::Arc<Embedder>> {
+    cell.get_or_init(|| async {
+        // Model parsing is CPU-bound.
+        tokio::task::spawn_blocking(Embedder::try_init)
+            .await
+            .ok()
+            .flatten()
+            .map(std::sync::Arc::new)
+    })
+    .await
+    .clone()
+}
