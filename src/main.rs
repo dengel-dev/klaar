@@ -117,6 +117,9 @@ enum Commands {
         /// Directory to scan
         #[arg(long)]
         path: String,
+        /// Rank related files for this repository-relative path (repeatable).
+        #[arg(long)]
+        review_target: Vec<String>,
     },
 
     /// Build, refresh, inspect, and serve the repository wiki
@@ -253,9 +256,21 @@ async fn main() -> Result<()> {
             println!("--- OUTPUT (Saved {} bytes) ---", saved_bytes);
             println!("{}", content);
         }
-        Commands::RepoFacts { path } => {
+        Commands::RepoFacts {
+            path,
+            review_target,
+        } => {
             use std::io::Write;
-            let facts = klaar::repo::RepositoryFacts::scan(std::path::Path::new(&path))?;
+            // Directory scanners pinned to the original argv can opt in via a
+            // JSON array. Old binaries ignore the variable and emit facts v1.
+            let targets = match std::env::var("KLAAR_REVIEW_TARGETS") {
+                Ok(json) if review_target.is_empty() => serde_json::from_str(&json)?,
+                _ => review_target,
+            };
+            let facts = klaar::repo::RepositoryFacts::scan_for_review(
+                std::path::Path::new(&path),
+                &targets,
+            )?;
             std::io::stdout().write_all(&facts.to_stable_json()?)?;
         }
         Commands::Wiki { command } => cmd_wiki(command).await?,

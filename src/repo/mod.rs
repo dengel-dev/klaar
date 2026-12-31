@@ -11,6 +11,8 @@ use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 use std::path::{Component, Path, PathBuf};
 use walkdir::WalkDir;
 
+mod review;
+
 pub const FACTS_SCHEMA_VERSION: u32 = 1;
 pub const DEFAULT_MAX_FILES: usize = 2_000;
 pub const DEFAULT_MAX_EDGES: usize = 10_000;
@@ -194,6 +196,9 @@ pub struct RepositoryFacts {
     pub trusted_docs: Vec<TrustedDocFact>,
     pub components: Vec<ComponentCandidate>,
     pub diagnostics: Vec<ScanDiagnostic>,
+    /// Advisory paths in rank order by requested target. Absent for normal scans.
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    pub review_suggestions: BTreeMap<String, Vec<String>>,
 }
 
 impl Default for RepositoryFacts {
@@ -208,6 +213,7 @@ impl Default for RepositoryFacts {
             trusted_docs: Vec::new(),
             components: Vec::new(),
             diagnostics: Vec::new(),
+            review_suggestions: BTreeMap::new(),
         }
     }
 }
@@ -244,7 +250,12 @@ impl RepositoryFacts {
         trusted_documents: &[String],
         excluded_paths: &[String],
     ) -> Result<Self> {
-        scan_repository_inner(root, options, Some(trusted_documents), excluded_paths)
+        scan_repository_inner(root, options, Some(trusted_documents), excluded_paths, &[])
+    }
+
+    /// Scan once and rank related source files for repository-relative paths.
+    pub fn scan_for_review(root: &Path, targets: &[String]) -> Result<Self> {
+        scan_repository_inner(root, ScanOptions::default(), None, &[], targets)
     }
 
     /// Serialize a fully sorted facts snapshot for durable wiki state.
@@ -281,7 +292,7 @@ struct InferredDependency {
 }
 
 pub fn scan_repository(root: &Path, options: ScanOptions) -> Result<RepositoryFacts> {
-    scan_repository_inner(root, options, None, &[])
+    scan_repository_inner(root, options, None, &[], &[])
 }
 
 fn scan_repository_inner(
@@ -289,6 +300,7 @@ fn scan_repository_inner(
     options: ScanOptions,
     trusted_documents: Option<&[String]>,
     excluded_paths: &[String],
+    review_targets: &[String],
 ) -> Result<RepositoryFacts> {
     let root = root
         .canonicalize()
@@ -653,7 +665,9 @@ fn scan_repository_inner(
     facts.files.sort_by(|a, b| a.path.cmp(&b.path));
     facts.manifests.sort_by(|a, b| a.path.cmp(&b.path));
     facts.trusted_docs.sort_by(|a, b| a.path.cmp(&b.path));
-    let _ = source_index;
+    if !review_targets.is_empty() {
+        facts.review_suggestions = review::suggest(&sources, &source_index, &facts, review_targets);
+    }
     Ok(facts)
 }
 
