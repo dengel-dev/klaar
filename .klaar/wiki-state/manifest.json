@@ -191,6 +191,17 @@
           "evidence_kind": "Dependency"
         },
         {
+          "id": "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d",
+          "source": {
+            "path": "src/repo/mod.rs",
+            "kind": "Source",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
+          "evidence_kind": "SourceExcerpt"
+        },
+        {
           "id": "evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335",
           "source": {
             "path": "src/tools/index.rs",
@@ -275,17 +286,6 @@
           },
           "content_hash": "da262e1c0e7116cd48a260b5b3a0c3149702da6e9a8ad2413251449c2969032a",
           "evidence_kind": "Dependency"
-        },
-        {
-          "id": "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49",
-          "source": {
-            "path": "src/main.rs",
-            "kind": "Source",
-            "stable_id": null
-          },
-          "range": null,
-          "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
-          "evidence_kind": "SourceExcerpt"
         },
         {
           "id": "evidence-1eb41993b5bcc6c8ac7eb4a340fc6b7f0ca816f5d60df779e3c5f472d0104d2d",
@@ -842,17 +842,6 @@
           "evidence_kind": "Dependency"
         },
         {
-          "id": "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5",
-          "source": {
-            "path": "src/repo/mod.rs",
-            "kind": "Source",
-            "stable_id": null
-          },
-          "range": null,
-          "content_hash": "9e75324fe6c2f11689c64fd3267f8ebcbd60794ec9995cef84f6f135956b1527",
-          "evidence_kind": "SourceExcerpt"
-        },
-        {
           "id": "evidence-4e5057a9b83e83689f66ab4e8cbdc304a447fea216aed7d2d817632e27d43e5c",
           "source": {
             "path": "src/wiki/mod.rs",
@@ -1393,6 +1382,22 @@
           "evidence_kind": "SourceExcerpt"
         },
         {
+          "id": "evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965",
+          "source": {
+            "path": "src/repo/mod.rs",
+            "kind": "Dependency",
+            "stable_id": null
+          },
+          "range": {
+            "start_line": 14,
+            "start_column": 1,
+            "end_line": 14,
+            "end_column": 1
+          },
+          "content_hash": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
+          "evidence_kind": "Dependency"
+        },
+        {
           "id": "evidence-7743ac4a2d188121b8a7154867f65227161cc4b72cd9b46142a27b600613023b",
           "source": {
             "path": "tests/fixtures/wiki/rust-basic/src/config.rs",
@@ -1661,22 +1666,6 @@
           "range": null,
           "content_hash": "105636969131fd7cda3bbe2978541ed90b2774814e4e1d7a7c5de48846786589",
           "evidence_kind": "SourceExcerpt"
-        },
-        {
-          "id": "evidence-95ae03d915b06e55551b5e12686ca8c14afb9db8c5593a0b03e5e6dd7b41395b",
-          "source": {
-            "path": "src/repo/mod.rs",
-            "kind": "Dependency",
-            "stable_id": null
-          },
-          "range": {
-            "start_line": 6,
-            "start_column": 1,
-            "end_line": 6,
-            "end_column": 1
-          },
-          "content_hash": "9e75324fe6c2f11689c64fd3267f8ebcbd60794ec9995cef84f6f135956b1527",
-          "evidence_kind": "Dependency"
         },
         {
           "id": "evidence-97638469f6a9f4d75c1b08398fc4ec4825255baaf4f4928d0f90feb3064c410d",
@@ -2232,6 +2221,17 @@
           "evidence_kind": "SourceExcerpt"
         },
         {
+          "id": "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054",
+          "source": {
+            "path": "src/main.rs",
+            "kind": "Source",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "584445c62659acc1900c8f4dba38d567c91f060099e92a2cff521212beb063e3",
+          "evidence_kind": "SourceExcerpt"
+        },
+        {
           "id": "evidence-c1c7f8f480db4a9933b3a8db35e4cd2fe7da6d41c14a46b2b35d2ca15226bfae",
           "source": {
             "path": "src/lib.rs",
@@ -2302,14 +2302,14 @@
           "evidence_kind": "Dependency"
         },
         {
-          "id": "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0",
+          "id": "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b",
           "source": {
-            "path": "tests/repo_facts_cli.rs",
+            "path": "src/repo/review.rs",
             "kind": "Source",
             "stable_id": null
           },
           "range": null,
-          "content_hash": "908dc4ee253b1e8522f73f74c3cc610adc5b35cb9fb98078d1e1579947bd36c6",
+          "content_hash": "44de36ac35bdb3a3f473ab17def301247e11c656146ead9648f598ba878c0453",
           "evidence_kind": "SourceExcerpt"
         },
         {
@@ -2544,6 +2544,17 @@
           "evidence_kind": "Dependency"
         },
         {
+          "id": "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9",
+          "source": {
+            "path": "tests/repo_facts_cli.rs",
+            "kind": "Source",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "73fb45c9886c0760c996e2bd5afecf02dfa0278c4cb6cdd119e63d0cd1fb735d",
+          "evidence_kind": "SourceExcerpt"
+        },
+        {
           "id": "evidence-dd2e711281127664f4ad77b138134af59c3f85aef8a456d541eec6aaed2892e4",
           "source": {
             "path": "src/wiki/mod.rs",
@@ -2557,6 +2568,22 @@
             "end_column": 1
           },
           "content_hash": "d063486bcaafaad74cae5318c95c08985e4dfeb22e58987c3abd75819c383074",
+          "evidence_kind": "Dependency"
+        },
+        {
+          "id": "evidence-dfd91f3f762a5577897759d2fa20af4242c71cb2838e0df5f5e3535b1086b1bd",
+          "source": {
+            "path": "src/repo/mod.rs",
+            "kind": "Dependency",
+            "stable_id": null
+          },
+          "range": {
+            "start_line": 6,
+            "start_column": 1,
+            "end_line": 6,
+            "end_column": 1
+          },
+          "content_hash": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
           "evidence_kind": "Dependency"
         },
         {
@@ -3006,7 +3033,7 @@
         "operations",
         "testing"
       ],
-      "evidence_hash": "c8bdd4d71a495b750b209e5f5e7aced485ae2e1865c5ee0cfe7f915a34722e4f",
+      "evidence_hash": "876c437db67432d3f39f5e524241b130eb8dc591774819fb11301618234106dd",
       "structured_claims": [
         {
           "claim_id": "claim-1",
@@ -3107,13 +3134,21 @@
         {
           "claim_id": "claim-13",
           "kind": "Fact",
+          "text": "Source-backed evidence `evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d` is available.",
+          "evidence": [
+            "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d"
+          ]
+        },
+        {
+          "claim_id": "claim-14",
+          "kind": "Fact",
           "text": "Source-backed evidence `evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335` is available.",
           "evidence": [
             "evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335"
           ]
         },
         {
-          "claim_id": "claim-14",
+          "claim_id": "claim-15",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-11c1d030634a20828f4dec17cf2abeb75332d7c5b86be809c70ac73a86d4d127` is available.",
           "evidence": [
@@ -3121,7 +3156,7 @@
           ]
         },
         {
-          "claim_id": "claim-15",
+          "claim_id": "claim-16",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-12dea0cd13672f49cbb1b3c10804a7b6689c5b207fc6bfc2d29b98bdd5379811` is available.",
           "evidence": [
@@ -3129,7 +3164,7 @@
           ]
         },
         {
-          "claim_id": "claim-16",
+          "claim_id": "claim-17",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-13307b3c9088cd4d6e6d14a2fe524c8403e4860bcd9da954d8c57087de0b590c` is available.",
           "evidence": [
@@ -3137,7 +3172,7 @@
           ]
         },
         {
-          "claim_id": "claim-17",
+          "claim_id": "claim-18",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-13db296bf7c43c4292f441c8db5f4d71726f35e61aea40a39c123564d03b376a` is available.",
           "evidence": [
@@ -3145,19 +3180,11 @@
           ]
         },
         {
-          "claim_id": "claim-18",
+          "claim_id": "claim-19",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-150f28264bdfaf1535fe3a0fc7498ff6d5a61300759e8cb7cece50a9cecc3d6c` is available.",
           "evidence": [
             "evidence-150f28264bdfaf1535fe3a0fc7498ff6d5a61300759e8cb7cece50a9cecc3d6c"
-          ]
-        },
-        {
-          "claim_id": "claim-19",
-          "kind": "Fact",
-          "text": "Source-backed evidence `evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49` is available.",
-          "evidence": [
-            "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49"
           ]
         },
         {
@@ -3475,21 +3502,13 @@
         {
           "claim_id": "claim-59",
           "kind": "Fact",
-          "text": "Source-backed evidence `evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5` is available.",
-          "evidence": [
-            "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5"
-          ]
-        },
-        {
-          "claim_id": "claim-60",
-          "kind": "Fact",
           "text": "Source-backed evidence `evidence-4e5057a9b83e83689f66ab4e8cbdc304a447fea216aed7d2d817632e27d43e5c` is available.",
           "evidence": [
             "evidence-4e5057a9b83e83689f66ab4e8cbdc304a447fea216aed7d2d817632e27d43e5c"
           ]
         },
         {
-          "claim_id": "claim-61",
+          "claim_id": "claim-60",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-4e87415d36bf0396cc00679eef283add8262b08d9c4fb0cb6ae4f8ffb0da63cf` is available.",
           "evidence": [
@@ -3497,7 +3516,7 @@
           ]
         },
         {
-          "claim_id": "claim-62",
+          "claim_id": "claim-61",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-4f16fc37bd968e0c905c23d5e5cb5f828a73afd4bc8b7b63a08970abcf36da4f` is available.",
           "evidence": [
@@ -3505,7 +3524,7 @@
           ]
         },
         {
-          "claim_id": "claim-63",
+          "claim_id": "claim-62",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-4f69a6c3c1c8b6f64e8be659e5aa79586b1811a15539622ba5936b4a8064cd71` is available.",
           "evidence": [
@@ -3513,15 +3532,23 @@
           ]
         },
         {
-          "claim_id": "claim-64",
+          "claim_id": "claim-63",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-501c50ea6b66866f4cd586d3fe9f60fd045f30bce49ce1950dadde3861da4f42` is available.",
           "evidence": [
             "evidence-501c50ea6b66866f4cd586d3fe9f60fd045f30bce49ce1950dadde3861da4f42"
           ]
+        },
+        {
+          "claim_id": "claim-64",
+          "kind": "Fact",
+          "text": "Source-backed evidence `evidence-509fa123cbc1df4a0ebed867f145291a3267e997ea098e274eebf2d17ba93b9a` is available.",
+          "evidence": [
+            "evidence-509fa123cbc1df4a0ebed867f145291a3267e997ea098e274eebf2d17ba93b9a"
+          ]
         }
       ],
-      "content_hash": "3157435e5c204195c732498892849f75747729b2a4b37559ba52c3594f251dad",
+      "content_hash": "69dae3c79d24e76926c6fe9ea69dc5ee92b15776ba456697c2f06aa22fd5e5c2",
       "stale_reasons": []
     },
     {
@@ -3986,14 +4013,14 @@
       "title": "src/main.rs",
       "evidence": [
         {
-          "id": "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49",
+          "id": "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054",
           "source": {
             "path": "src/main.rs",
             "kind": "Source",
             "stable_id": null
           },
           "range": null,
-          "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
+          "content_hash": "584445c62659acc1900c8f4dba38d567c91f060099e92a2cff521212beb063e3",
           "evidence_kind": "SourceExcerpt"
         }
       ],
@@ -4018,18 +4045,18 @@
         "operations",
         "testing"
       ],
-      "evidence_hash": "34ed9e9694fe6905ef3dcd3ee2cae1e81cd82bda864949458dc754a222296dfe",
+      "evidence_hash": "b730ee6178026fdb9b2e0b72f9b59ea3cee5abd93f779a32f7855ed72fd9076f",
       "structured_claims": [
         {
           "claim_id": "claim-1",
           "kind": "Fact",
-          "text": "Source-backed evidence `evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49` is available.",
+          "text": "Source-backed evidence `evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054` is available.",
           "evidence": [
-            "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49"
+            "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054"
           ]
         }
       ],
-      "content_hash": "2c981431e0b314e0b9cdef02734457d42c6d0039ff4f7bba6a64f029f5227707",
+      "content_hash": "2d0c8b141eb0c3b2df577164805edcaeb579ffa145a4e5ca6165dc4e0b76b7b1",
       "stale_reasons": []
     },
     {
@@ -4496,14 +4523,14 @@
           "evidence_kind": "SourceExcerpt"
         },
         {
-          "id": "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0",
+          "id": "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9",
           "source": {
             "path": "tests/repo_facts_cli.rs",
             "kind": "Source",
             "stable_id": null
           },
           "range": null,
-          "content_hash": "908dc4ee253b1e8522f73f74c3cc610adc5b35cb9fb98078d1e1579947bd36c6",
+          "content_hash": "73fb45c9886c0760c996e2bd5afecf02dfa0278c4cb6cdd119e63d0cd1fb735d",
           "evidence_kind": "SourceExcerpt"
         },
         {
@@ -4539,7 +4566,7 @@
         "operations",
         "testing"
       ],
-      "evidence_hash": "36a60a2bfbde919c61429fef56ced9c989b1b1b1fb1d679c54fef93b97ffd17f",
+      "evidence_hash": "658659fed61c14543bad92e7c0ca9fa26142306d2adf3ed6deebebc9cc16d921",
       "structured_claims": [
         {
           "claim_id": "claim-1",
@@ -4824,9 +4851,9 @@
         {
           "claim_id": "claim-36",
           "kind": "Fact",
-          "text": "Source-backed evidence `evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0` is available.",
+          "text": "Source-backed evidence `evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9` is available.",
           "evidence": [
-            "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0"
+            "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9"
           ]
         },
         {
@@ -4838,7 +4865,7 @@
           ]
         }
       ],
-      "content_hash": "e7b6a2782dcc1b59d84186d61f01c2e6626514c6a2fe4d4f3de3f49c63c3fae4",
+      "content_hash": "b496a89b4a384948260890fc4fce3abb69b0ed3bd3f04f1577111238aa52ecae",
       "stale_reasons": []
     },
     {
@@ -5003,14 +5030,25 @@
       "title": "src/repo",
       "evidence": [
         {
-          "id": "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5",
+          "id": "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d",
           "source": {
             "path": "src/repo/mod.rs",
             "kind": "Source",
             "stable_id": null
           },
           "range": null,
-          "content_hash": "9e75324fe6c2f11689c64fd3267f8ebcbd60794ec9995cef84f6f135956b1527",
+          "content_hash": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
+          "evidence_kind": "SourceExcerpt"
+        },
+        {
+          "id": "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b",
+          "source": {
+            "path": "src/repo/review.rs",
+            "kind": "Source",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "44de36ac35bdb3a3f473ab17def301247e11c656146ead9648f598ba878c0453",
           "evidence_kind": "SourceExcerpt"
         }
       ],
@@ -5035,18 +5073,26 @@
         "operations",
         "testing"
       ],
-      "evidence_hash": "0e92e497989bc0dfd1d29ba1298643fd4175e846c663a6c477d2fc775cf75c21",
+      "evidence_hash": "481ab7a5fc5b0eedb669218f3d608d71a25bbd2082c514e4a026747c423d4604",
       "structured_claims": [
         {
           "claim_id": "claim-1",
           "kind": "Fact",
-          "text": "Source-backed evidence `evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5` is available.",
+          "text": "Source-backed evidence `evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d` is available.",
           "evidence": [
-            "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5"
+            "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d"
+          ]
+        },
+        {
+          "claim_id": "claim-2",
+          "kind": "Fact",
+          "text": "Source-backed evidence `evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b` is available.",
+          "evidence": [
+            "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b"
           ]
         }
       ],
-      "content_hash": "4d0d185781d62cd0c85723df929614abf5b4d0ed830ef01e852a6010ec181674",
+      "content_hash": "94a80510c978562cca6c426fd67971a2dd970d08b34b9d8e08da7b7486eaacfb",
       "stale_reasons": []
     },
     {
@@ -6458,6 +6504,22 @@
           "evidence_kind": "Dependency"
         },
         {
+          "id": "evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965",
+          "source": {
+            "path": "src/repo/mod.rs",
+            "kind": "Dependency",
+            "stable_id": null
+          },
+          "range": {
+            "start_line": 14,
+            "start_column": 1,
+            "end_line": 14,
+            "end_column": 1
+          },
+          "content_hash": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
+          "evidence_kind": "Dependency"
+        },
+        {
           "id": "evidence-779ce4cd6216088d91801039662f6f421aa990342e05e0ea8aa05d6fce20d4a4",
           "source": {
             "path": "src/wiki/mod.rs",
@@ -6615,22 +6677,6 @@
             "end_column": 1
           },
           "content_hash": "4ff33f1cc34409a289fe42a159ba061215d98696b18f3b6f4d7eee3c1f676f8c",
-          "evidence_kind": "Dependency"
-        },
-        {
-          "id": "evidence-95ae03d915b06e55551b5e12686ca8c14afb9db8c5593a0b03e5e6dd7b41395b",
-          "source": {
-            "path": "src/repo/mod.rs",
-            "kind": "Dependency",
-            "stable_id": null
-          },
-          "range": {
-            "start_line": 6,
-            "start_column": 1,
-            "end_line": 6,
-            "end_column": 1
-          },
-          "content_hash": "9e75324fe6c2f11689c64fd3267f8ebcbd60794ec9995cef84f6f135956b1527",
           "evidence_kind": "Dependency"
         },
         {
@@ -7306,6 +7352,22 @@
           "evidence_kind": "Dependency"
         },
         {
+          "id": "evidence-dfd91f3f762a5577897759d2fa20af4242c71cb2838e0df5f5e3535b1086b1bd",
+          "source": {
+            "path": "src/repo/mod.rs",
+            "kind": "Dependency",
+            "stable_id": null
+          },
+          "range": {
+            "start_line": 6,
+            "start_column": 1,
+            "end_line": 6,
+            "end_column": 1
+          },
+          "content_hash": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
+          "evidence_kind": "Dependency"
+        },
+        {
           "id": "evidence-e08bbaba3000dd174b6bd5a33e831b46b1165f000d80e436c6fb1e15d25a9662",
           "source": {
             "path": "src/wiki/build.rs",
@@ -7631,7 +7693,7 @@
         "operations",
         "testing"
       ],
-      "evidence_hash": "373157eea814192dd1ea4b35faa87f64e3da1d62a7895641f4af713022cbf1b8",
+      "evidence_hash": "0ad560e611c1276468d71a4bb5282aecbe76ca3136ef342822b851111685f00c",
       "structured_claims": [
         {
           "claim_id": "claim-1",
@@ -8100,13 +8162,21 @@
         {
           "claim_id": "claim-59",
           "kind": "Fact",
+          "text": "Source-backed evidence `evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965` is available.",
+          "evidence": [
+            "evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965"
+          ]
+        },
+        {
+          "claim_id": "claim-60",
+          "kind": "Fact",
           "text": "Source-backed evidence `evidence-779ce4cd6216088d91801039662f6f421aa990342e05e0ea8aa05d6fce20d4a4` is available.",
           "evidence": [
             "evidence-779ce4cd6216088d91801039662f6f421aa990342e05e0ea8aa05d6fce20d4a4"
           ]
         },
         {
-          "claim_id": "claim-60",
+          "claim_id": "claim-61",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-787737e46c500aeb62b21e55ce5b74f9e16c7c2475fdb4b75749d8be32473249` is available.",
           "evidence": [
@@ -8114,7 +8184,7 @@
           ]
         },
         {
-          "claim_id": "claim-61",
+          "claim_id": "claim-62",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-7918aa2fa80336e1688dabcdba08e69de0a6be5089d899bbb5757fbf74ae0ea4` is available.",
           "evidence": [
@@ -8122,7 +8192,7 @@
           ]
         },
         {
-          "claim_id": "claim-62",
+          "claim_id": "claim-63",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-79fc40f6bc30e93081554d55da86d293c4cdbc8d9f26164fe5ea633ad3f892e8` is available.",
           "evidence": [
@@ -8130,23 +8200,15 @@
           ]
         },
         {
-          "claim_id": "claim-63",
+          "claim_id": "claim-64",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-7c6353b0e89c0115a16c7ef235bdafe327c487b4800b0e2f55e9afb35856300e` is available.",
           "evidence": [
             "evidence-7c6353b0e89c0115a16c7ef235bdafe327c487b4800b0e2f55e9afb35856300e"
           ]
-        },
-        {
-          "claim_id": "claim-64",
-          "kind": "Fact",
-          "text": "Source-backed evidence `evidence-7e5b75ada852b3229a147c9e3b9ebdec67c7678567d0fea7abb04da068c6fdc3` is available.",
-          "evidence": [
-            "evidence-7e5b75ada852b3229a147c9e3b9ebdec67c7678567d0fea7abb04da068c6fdc3"
-          ]
         }
       ],
-      "content_hash": "680e393363b74ed680a46c0fa977b8b76b472225642d39d4da68707ba395a1fe",
+      "content_hash": "80472abecd6202359f1abca1984fa4a8f21556d2ccfa9edf4cd5bea754f1cda3",
       "stale_reasons": []
     },
     {
@@ -8164,17 +8226,6 @@
           },
           "range": null,
           "content_hash": "fbe4637bf1f29592930dcb5d2eecb3b5389566ecf0b897f1799b6841e460c199",
-          "evidence_kind": "TrustedDocument"
-        },
-        {
-          "id": "evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704",
-          "source": {
-            "path": "README.md",
-            "kind": "TrustedDocument",
-            "stable_id": null
-          },
-          "range": null,
-          "content_hash": "7efab22108f24fb43f2c7c672a0491e1f840da224eabfd531370bdd1ae27209e",
           "evidence_kind": "TrustedDocument"
         },
         {
@@ -8208,6 +8259,17 @@
           },
           "range": null,
           "content_hash": "3a05bf17463c08384d7bdff193256fe3798e4bd233615728a1a0b9ca6e0a567e",
+          "evidence_kind": "TrustedDocument"
+        },
+        {
+          "id": "evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d",
+          "source": {
+            "path": "README.md",
+            "kind": "TrustedDocument",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "a4aeda448617c28ccd5ef53d12aa6de37419e81767bb45496484ee2eac4810f0",
           "evidence_kind": "TrustedDocument"
         },
         {
@@ -8265,7 +8327,7 @@
         "operations",
         "testing"
       ],
-      "evidence_hash": "e9336f762ba0a56a8c31905cce9ffdf6aa64b42077b990ef672419e98c63c5ba",
+      "evidence_hash": "ba2d62e01b08648bfce8cc9405346331547bc0c0e0c7c071d28d6206792a6ec0",
       "structured_claims": [
         {
           "claim_id": "claim-1",
@@ -8278,21 +8340,13 @@
         {
           "claim_id": "claim-2",
           "kind": "Fact",
-          "text": "Source-backed evidence `evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704` is available.",
-          "evidence": [
-            "evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704"
-          ]
-        },
-        {
-          "claim_id": "claim-3",
-          "kind": "Fact",
           "text": "Source-backed evidence `evidence-48a3490333e70b33d7ec8abea9a99e550f00ff93eae03fa8d87fa1e3ec9c2ee3` is available.",
           "evidence": [
             "evidence-48a3490333e70b33d7ec8abea9a99e550f00ff93eae03fa8d87fa1e3ec9c2ee3"
           ]
         },
         {
-          "claim_id": "claim-4",
+          "claim_id": "claim-3",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-59167d62e0daa0255d2f69b305f0b1205f0f3c6e6d0dfc179080ecb4352a0a2b` is available.",
           "evidence": [
@@ -8300,11 +8354,19 @@
           ]
         },
         {
-          "claim_id": "claim-5",
+          "claim_id": "claim-4",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-5ca8ccff6807d4d8d13a233d6cee03c1855ca0107a5b0dae61f8605353d0c2df` is available.",
           "evidence": [
             "evidence-5ca8ccff6807d4d8d13a233d6cee03c1855ca0107a5b0dae61f8605353d0c2df"
+          ]
+        },
+        {
+          "claim_id": "claim-5",
+          "kind": "Fact",
+          "text": "Source-backed evidence `evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d` is available.",
+          "evidence": [
+            "evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d"
           ]
         },
         {
@@ -8332,7 +8394,7 @@
           ]
         }
       ],
-      "content_hash": "9073bc807db3d296b2b5c4712fdd9bea93ee48a5c0fab107c4a52c70044f1bd3",
+      "content_hash": "5a9f6a1090f3ca3441a03216aed3e2ee42a300bda993bf3ba7581057dbf82a56",
       "stale_reasons": []
     },
     {
@@ -8375,6 +8437,17 @@
           "evidence_kind": "SourceExcerpt"
         },
         {
+          "id": "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d",
+          "source": {
+            "path": "src/repo/mod.rs",
+            "kind": "Source",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
+          "evidence_kind": "SourceExcerpt"
+        },
+        {
           "id": "evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335",
           "source": {
             "path": "src/tools/index.rs",
@@ -8405,28 +8478,6 @@
           },
           "range": null,
           "content_hash": "fbe4637bf1f29592930dcb5d2eecb3b5389566ecf0b897f1799b6841e460c199",
-          "evidence_kind": "TrustedDocument"
-        },
-        {
-          "id": "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49",
-          "source": {
-            "path": "src/main.rs",
-            "kind": "Source",
-            "stable_id": null
-          },
-          "range": null,
-          "content_hash": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
-          "evidence_kind": "SourceExcerpt"
-        },
-        {
-          "id": "evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704",
-          "source": {
-            "path": "README.md",
-            "kind": "TrustedDocument",
-            "stable_id": null
-          },
-          "range": null,
-          "content_hash": "7efab22108f24fb43f2c7c672a0491e1f840da224eabfd531370bdd1ae27209e",
           "evidence_kind": "TrustedDocument"
         },
         {
@@ -8617,17 +8668,6 @@
           "evidence_kind": "TrustedDocument"
         },
         {
-          "id": "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5",
-          "source": {
-            "path": "src/repo/mod.rs",
-            "kind": "Source",
-            "stable_id": null
-          },
-          "range": null,
-          "content_hash": "9e75324fe6c2f11689c64fd3267f8ebcbd60794ec9995cef84f6f135956b1527",
-          "evidence_kind": "SourceExcerpt"
-        },
-        {
           "id": "evidence-4f16fc37bd968e0c905c23d5e5cb5f828a73afd4bc8b7b63a08970abcf36da4f",
           "source": {
             "path": "tests/fixtures/wiki/typescript-basic/src/math.ts",
@@ -8780,6 +8820,17 @@
           "range": null,
           "content_hash": "ef745768c0bab019316d942d2101470abe9f1f996a85b097e3234ab705fdabcb",
           "evidence_kind": "SourceExcerpt"
+        },
+        {
+          "id": "evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d",
+          "source": {
+            "path": "README.md",
+            "kind": "TrustedDocument",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "a4aeda448617c28ccd5ef53d12aa6de37419e81767bb45496484ee2eac4810f0",
+          "evidence_kind": "TrustedDocument"
         },
         {
           "id": "evidence-626db265bcae2394fde722d1f5ec4849b8872ec3c1e7d33ee7ddaf4bd2aa5a08",
@@ -9178,6 +9229,17 @@
           "evidence_kind": "SourceExcerpt"
         },
         {
+          "id": "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054",
+          "source": {
+            "path": "src/main.rs",
+            "kind": "Source",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "584445c62659acc1900c8f4dba38d567c91f060099e92a2cff521212beb063e3",
+          "evidence_kind": "SourceExcerpt"
+        },
+        {
           "id": "evidence-c1c7f8f480db4a9933b3a8db35e4cd2fe7da6d41c14a46b2b35d2ca15226bfae",
           "source": {
             "path": "src/lib.rs",
@@ -9200,14 +9262,14 @@
           "evidence_kind": "SourceExcerpt"
         },
         {
-          "id": "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0",
+          "id": "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b",
           "source": {
-            "path": "tests/repo_facts_cli.rs",
+            "path": "src/repo/review.rs",
             "kind": "Source",
             "stable_id": null
           },
           "range": null,
-          "content_hash": "908dc4ee253b1e8522f73f74c3cc610adc5b35cb9fb98078d1e1579947bd36c6",
+          "content_hash": "44de36ac35bdb3a3f473ab17def301247e11c656146ead9648f598ba878c0453",
           "evidence_kind": "SourceExcerpt"
         },
         {
@@ -9308,6 +9370,17 @@
           "range": null,
           "content_hash": "bb754dfd611a0cd1400aa4f46b1fca9a838f3e52a9fd95fea21edcc06597ad6b",
           "evidence_kind": "Manifest"
+        },
+        {
+          "id": "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9",
+          "source": {
+            "path": "tests/repo_facts_cli.rs",
+            "kind": "Source",
+            "stable_id": null
+          },
+          "range": null,
+          "content_hash": "73fb45c9886c0760c996e2bd5afecf02dfa0278c4cb6cdd119e63d0cd1fb735d",
+          "evidence_kind": "SourceExcerpt"
         },
         {
           "id": "evidence-e3575b1e441f79076ce024068d623205f881ec965a3f312dbcc80c943bb79e07",
@@ -9463,7 +9536,7 @@
         "operations",
         "testing"
       ],
-      "evidence_hash": "b3cadcaf5f6c0610fd18b04d508654ddc8d8ed3d2080c43e58f15c9ffee9fa04",
+      "evidence_hash": "6fccaf4aa77db29d81f043987d733427eca16dedaefb43449db927311a9e6260",
       "structured_claims": [
         {
           "claim_id": "claim-1",
@@ -9492,13 +9565,21 @@
         {
           "claim_id": "claim-4",
           "kind": "Fact",
+          "text": "Source-backed evidence `evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d` is available.",
+          "evidence": [
+            "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d"
+          ]
+        },
+        {
+          "claim_id": "claim-5",
+          "kind": "Fact",
           "text": "Source-backed evidence `evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335` is available.",
           "evidence": [
             "evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335"
           ]
         },
         {
-          "claim_id": "claim-5",
+          "claim_id": "claim-6",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-12dea0cd13672f49cbb1b3c10804a7b6689c5b207fc6bfc2d29b98bdd5379811` is available.",
           "evidence": [
@@ -9506,7 +9587,7 @@
           ]
         },
         {
-          "claim_id": "claim-6",
+          "claim_id": "claim-7",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-183274b203b12d78e285b9935fe41db6aacd960676b7233b790ab6b68f4837c2` is available.",
           "evidence": [
@@ -9514,23 +9595,7 @@
           ]
         },
         {
-          "claim_id": "claim-7",
-          "kind": "Fact",
-          "text": "Source-backed evidence `evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49` is available.",
-          "evidence": [
-            "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49"
-          ]
-        },
-        {
           "claim_id": "claim-8",
-          "kind": "Fact",
-          "text": "Source-backed evidence `evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704` is available.",
-          "evidence": [
-            "evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704"
-          ]
-        },
-        {
-          "claim_id": "claim-9",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-2738b0f8ec46dd0a515ed278c0a4b94d94372e09ddb3697ad979d5c21721e337` is available.",
           "evidence": [
@@ -9538,7 +9603,7 @@
           ]
         },
         {
-          "claim_id": "claim-10",
+          "claim_id": "claim-9",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-292a9f953f0c7e022bc3e8a0e48f23397032788da396669ae3a477e84319e4fa` is available.",
           "evidence": [
@@ -9546,7 +9611,7 @@
           ]
         },
         {
-          "claim_id": "claim-11",
+          "claim_id": "claim-10",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-2a0f65a7cd486b29abc67da7d70d807a68acd5667d571db7b2695adc87a7ae1c` is available.",
           "evidence": [
@@ -9554,7 +9619,7 @@
           ]
         },
         {
-          "claim_id": "claim-12",
+          "claim_id": "claim-11",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-2cb0309b91c06ec358737eb56f94f28eb698fa693f88788af40712236217a6d8` is available.",
           "evidence": [
@@ -9562,7 +9627,7 @@
           ]
         },
         {
-          "claim_id": "claim-13",
+          "claim_id": "claim-12",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-2debd1b20289d6fcf3bd156522d5c92e5907af3cfaadd2eea3a66003ef9d91b4` is available.",
           "evidence": [
@@ -9570,7 +9635,7 @@
           ]
         },
         {
-          "claim_id": "claim-14",
+          "claim_id": "claim-13",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-30c2f0b1a51e809ec1a3fe160fd308ced3cf89b9db896d3589529ba1e337f6a6` is available.",
           "evidence": [
@@ -9578,7 +9643,7 @@
           ]
         },
         {
-          "claim_id": "claim-15",
+          "claim_id": "claim-14",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-31594c0cf1b4a6b7857be513c21c7514d4296f63785cd5cd791218b79b1640d1` is available.",
           "evidence": [
@@ -9586,7 +9651,7 @@
           ]
         },
         {
-          "claim_id": "claim-16",
+          "claim_id": "claim-15",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-31df93b61efda141817bd0f58afb77f109d5634e90494fe9028b10d55913fd65` is available.",
           "evidence": [
@@ -9594,7 +9659,7 @@
           ]
         },
         {
-          "claim_id": "claim-17",
+          "claim_id": "claim-16",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-33c61e280bf2d779aa16e26799fd70b684f48b8bac789a3cfd9223d08714ac96` is available.",
           "evidence": [
@@ -9602,7 +9667,7 @@
           ]
         },
         {
-          "claim_id": "claim-18",
+          "claim_id": "claim-17",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-34f3f2e7c93a964d3d180241a2a5a49cdd45cb0acab62883338eddc35c831320` is available.",
           "evidence": [
@@ -9610,7 +9675,7 @@
           ]
         },
         {
-          "claim_id": "claim-19",
+          "claim_id": "claim-18",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-39b4a1a9ddb9774f8b6450217bd3af855ddcc858532d34211744f6518f27e85b` is available.",
           "evidence": [
@@ -9618,7 +9683,7 @@
           ]
         },
         {
-          "claim_id": "claim-20",
+          "claim_id": "claim-19",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-3a53af775555222d4b92c902254e22ad9c02cbd23c946b5a36e1f8bc8af64bae` is available.",
           "evidence": [
@@ -9626,7 +9691,7 @@
           ]
         },
         {
-          "claim_id": "claim-21",
+          "claim_id": "claim-20",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-3cdb801c8377d76d10a2ae194540b38196c8792bbd570635449e4a931ed643ad` is available.",
           "evidence": [
@@ -9634,7 +9699,7 @@
           ]
         },
         {
-          "claim_id": "claim-22",
+          "claim_id": "claim-21",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-3e3dc467b533d0079725fce341ce67368e52f55ce78b152e315924b85c1a7df2` is available.",
           "evidence": [
@@ -9642,7 +9707,7 @@
           ]
         },
         {
-          "claim_id": "claim-23",
+          "claim_id": "claim-22",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-3fb4b8559bae9bda7fcf032a67b4a942bee7b6eef2eb0ded3f59a9a100e9e41a` is available.",
           "evidence": [
@@ -9650,7 +9715,7 @@
           ]
         },
         {
-          "claim_id": "claim-24",
+          "claim_id": "claim-23",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-42c4f8af5981a5586c8acf96d5384a5a54b5a6370df111bb2579aff74ff43958` is available.",
           "evidence": [
@@ -9658,7 +9723,7 @@
           ]
         },
         {
-          "claim_id": "claim-25",
+          "claim_id": "claim-24",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-48a3490333e70b33d7ec8abea9a99e550f00ff93eae03fa8d87fa1e3ec9c2ee3` is available.",
           "evidence": [
@@ -9666,15 +9731,7 @@
           ]
         },
         {
-          "claim_id": "claim-26",
-          "kind": "Fact",
-          "text": "Source-backed evidence `evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5` is available.",
-          "evidence": [
-            "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5"
-          ]
-        },
-        {
-          "claim_id": "claim-27",
+          "claim_id": "claim-25",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-4f16fc37bd968e0c905c23d5e5cb5f828a73afd4bc8b7b63a08970abcf36da4f` is available.",
           "evidence": [
@@ -9682,7 +9739,7 @@
           ]
         },
         {
-          "claim_id": "claim-28",
+          "claim_id": "claim-26",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-4f69a6c3c1c8b6f64e8be659e5aa79586b1811a15539622ba5936b4a8064cd71` is available.",
           "evidence": [
@@ -9690,7 +9747,7 @@
           ]
         },
         {
-          "claim_id": "claim-29",
+          "claim_id": "claim-27",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-501c50ea6b66866f4cd586d3fe9f60fd045f30bce49ce1950dadde3861da4f42` is available.",
           "evidence": [
@@ -9698,7 +9755,7 @@
           ]
         },
         {
-          "claim_id": "claim-30",
+          "claim_id": "claim-28",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-52da79cf89d092c7ea72b2ee62b87bc5e527b4d573841631784affcdb4eb12bd` is available.",
           "evidence": [
@@ -9706,7 +9763,7 @@
           ]
         },
         {
-          "claim_id": "claim-31",
+          "claim_id": "claim-29",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-5451e4863c7e1cd69efd83eaf4577dc332199287b33c79331fe787e4723aa0a1` is available.",
           "evidence": [
@@ -9714,7 +9771,7 @@
           ]
         },
         {
-          "claim_id": "claim-32",
+          "claim_id": "claim-30",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-57062b367a9bc9ef94b966cb4b8d58cad3d1d4cf664881cb6f2e13d753b1ec67` is available.",
           "evidence": [
@@ -9722,7 +9779,7 @@
           ]
         },
         {
-          "claim_id": "claim-33",
+          "claim_id": "claim-31",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-59167d62e0daa0255d2f69b305f0b1205f0f3c6e6d0dfc179080ecb4352a0a2b` is available.",
           "evidence": [
@@ -9730,7 +9787,7 @@
           ]
         },
         {
-          "claim_id": "claim-34",
+          "claim_id": "claim-32",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-5935d9b2df2b52f93d259613865d38239a5b6cdda8f21edcd5c4ed2f8f8ed255` is available.",
           "evidence": [
@@ -9738,7 +9795,7 @@
           ]
         },
         {
-          "claim_id": "claim-35",
+          "claim_id": "claim-33",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-59c295554307118e36e8f3f539313d7f31d02426a7741c81d36dcfcf5db12bab` is available.",
           "evidence": [
@@ -9746,7 +9803,7 @@
           ]
         },
         {
-          "claim_id": "claim-36",
+          "claim_id": "claim-34",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-5ca8ccff6807d4d8d13a233d6cee03c1855ca0107a5b0dae61f8605353d0c2df` is available.",
           "evidence": [
@@ -9754,7 +9811,7 @@
           ]
         },
         {
-          "claim_id": "claim-37",
+          "claim_id": "claim-35",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-5d4a7e3db5ed8d93a81185b88ff5653320aad966a5183db42f71b47a5e43529c` is available.",
           "evidence": [
@@ -9762,7 +9819,7 @@
           ]
         },
         {
-          "claim_id": "claim-38",
+          "claim_id": "claim-36",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-5eacb62930f1c45e0c1b9a7f35c8b5f8304303c8b76967dd733b3bf444e65d08` is available.",
           "evidence": [
@@ -9770,7 +9827,7 @@
           ]
         },
         {
-          "claim_id": "claim-39",
+          "claim_id": "claim-37",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-5ee69b3d11fc0b6671591a2239105c71391e0c08e98b65f132803c3e2d04789e` is available.",
           "evidence": [
@@ -9778,7 +9835,7 @@
           ]
         },
         {
-          "claim_id": "claim-40",
+          "claim_id": "claim-38",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-60f8cb8ba9c59a6a90735300116d20bc87ddc34af16060eb39bc27c6d77c8a0c` is available.",
           "evidence": [
@@ -9786,7 +9843,15 @@
           ]
         },
         {
-          "claim_id": "claim-41",
+          "claim_id": "claim-39",
+          "kind": "Fact",
+          "text": "Source-backed evidence `evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d` is available.",
+          "evidence": [
+            "evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d"
+          ]
+        },
+        {
+          "claim_id": "claim-40",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-626db265bcae2394fde722d1f5ec4849b8872ec3c1e7d33ee7ddaf4bd2aa5a08` is available.",
           "evidence": [
@@ -9794,7 +9859,7 @@
           ]
         },
         {
-          "claim_id": "claim-42",
+          "claim_id": "claim-41",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-639eb19ca6f07f79bd1d2c862fed8c3fa88f00e9c494c196a51893b7bfeb6bb5` is available.",
           "evidence": [
@@ -9802,7 +9867,7 @@
           ]
         },
         {
-          "claim_id": "claim-43",
+          "claim_id": "claim-42",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-64ea4735079146e366882a5f8eabce19ccd6715ed79b7a81936d37bae16ca0ba` is available.",
           "evidence": [
@@ -9810,7 +9875,7 @@
           ]
         },
         {
-          "claim_id": "claim-44",
+          "claim_id": "claim-43",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-68f614c82c3cf89a9f861576583b31edf2413b4ff7b8b4e44585e2e246e0c861` is available.",
           "evidence": [
@@ -9818,7 +9883,7 @@
           ]
         },
         {
-          "claim_id": "claim-45",
+          "claim_id": "claim-44",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-6ce8dc0ec34ff8dfc17c9dd523fb7c4b2dd18f7f1e766d4a84e1bb4a4e715f7e` is available.",
           "evidence": [
@@ -9826,7 +9891,7 @@
           ]
         },
         {
-          "claim_id": "claim-46",
+          "claim_id": "claim-45",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-6dc8a3b517140113460defb53120646e65ee2646f254d396a2c1e041f52d4359` is available.",
           "evidence": [
@@ -9834,7 +9899,7 @@
           ]
         },
         {
-          "claim_id": "claim-47",
+          "claim_id": "claim-46",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-70e827739eba984fc489094f33950bc31578710dc4abd5c433a9297fdb468ee4` is available.",
           "evidence": [
@@ -9842,7 +9907,7 @@
           ]
         },
         {
-          "claim_id": "claim-48",
+          "claim_id": "claim-47",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-73ab02fe022f2fb5ed3fb24a13c171622acea9d5291574b3c389e3c728572de8` is available.",
           "evidence": [
@@ -9850,7 +9915,7 @@
           ]
         },
         {
-          "claim_id": "claim-49",
+          "claim_id": "claim-48",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-760eb3308f0e7a1f556ace12adf1df1bef37554deb748e5db152622abb870833` is available.",
           "evidence": [
@@ -9858,7 +9923,7 @@
           ]
         },
         {
-          "claim_id": "claim-50",
+          "claim_id": "claim-49",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-7743ac4a2d188121b8a7154867f65227161cc4b72cd9b46142a27b600613023b` is available.",
           "evidence": [
@@ -9866,7 +9931,7 @@
           ]
         },
         {
-          "claim_id": "claim-51",
+          "claim_id": "claim-50",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-7e86f2d55cb5bd36daed646772f2395279bb07242468c98c98a2742bb9470bf9` is available.",
           "evidence": [
@@ -9874,7 +9939,7 @@
           ]
         },
         {
-          "claim_id": "claim-52",
+          "claim_id": "claim-51",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-806f761bc8c594e1b67e9120171bcb17e555ed0411a4a23f77bb48f2f2ca873b` is available.",
           "evidence": [
@@ -9882,7 +9947,7 @@
           ]
         },
         {
-          "claim_id": "claim-53",
+          "claim_id": "claim-52",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-806f7b6c7cbbe9d18b9ad6857014ff0adbb77b941fb3442b8cd911552af18cf1` is available.",
           "evidence": [
@@ -9890,7 +9955,7 @@
           ]
         },
         {
-          "claim_id": "claim-54",
+          "claim_id": "claim-53",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-8200f70e3afeab79f3bb418fcf775632796a5e80ff4c587bbf1d7bec6ef60a02` is available.",
           "evidence": [
@@ -9898,7 +9963,7 @@
           ]
         },
         {
-          "claim_id": "claim-55",
+          "claim_id": "claim-54",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-856407abf99035ed85b90c75406319042e0217f739200d9bc50dc7b8f195c926` is available.",
           "evidence": [
@@ -9906,7 +9971,7 @@
           ]
         },
         {
-          "claim_id": "claim-56",
+          "claim_id": "claim-55",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-85cc35905fa329170341ee8f289428ad3698c4e22e6aa143f2334da363cea5e9` is available.",
           "evidence": [
@@ -9914,7 +9979,7 @@
           ]
         },
         {
-          "claim_id": "claim-57",
+          "claim_id": "claim-56",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-87bb6e989d01badb1c06f3d02ad30a4c4f1932322d4ae66bd4ce1f8260886ad6` is available.",
           "evidence": [
@@ -9922,7 +9987,7 @@
           ]
         },
         {
-          "claim_id": "claim-58",
+          "claim_id": "claim-57",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-87d83d85e12f1b67cce19ac591d545ecc85d74bf07a13177b5966cd24392c6f8` is available.",
           "evidence": [
@@ -9930,7 +9995,7 @@
           ]
         },
         {
-          "claim_id": "claim-59",
+          "claim_id": "claim-58",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-88100088d0f967e0c291f2b4f0e53690ae80fad2b34c51813b556a20ebf8acba` is available.",
           "evidence": [
@@ -9938,7 +10003,7 @@
           ]
         },
         {
-          "claim_id": "claim-60",
+          "claim_id": "claim-59",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-8aa76053154b6e73288363678ce02d0747db03c6e891dadc2283ddfb157b7ab5` is available.",
           "evidence": [
@@ -9946,7 +10011,7 @@
           ]
         },
         {
-          "claim_id": "claim-61",
+          "claim_id": "claim-60",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-8b7dc827f9c6855a7525c088846fe46879dc9e059b6c704918ea3518799c06c0` is available.",
           "evidence": [
@@ -9954,7 +10019,7 @@
           ]
         },
         {
-          "claim_id": "claim-62",
+          "claim_id": "claim-61",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-8cbaa6b7d074a66f5ca759b03de28dacfae20874d35a419e5383fdd772802d2c` is available.",
           "evidence": [
@@ -9962,7 +10027,7 @@
           ]
         },
         {
-          "claim_id": "claim-63",
+          "claim_id": "claim-62",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-9166edb683582991018a8d3525627a2fbd3b730059b5d00247c48e111ecd22cb` is available.",
           "evidence": [
@@ -9970,15 +10035,23 @@
           ]
         },
         {
-          "claim_id": "claim-64",
+          "claim_id": "claim-63",
           "kind": "Fact",
           "text": "Source-backed evidence `evidence-a0521bfd5949e065f034ea85c9c7dfa90e330107327eda49e6f7d28a58964c2c` is available.",
           "evidence": [
             "evidence-a0521bfd5949e065f034ea85c9c7dfa90e330107327eda49e6f7d28a58964c2c"
           ]
+        },
+        {
+          "claim_id": "claim-64",
+          "kind": "Fact",
+          "text": "Source-backed evidence `evidence-a501dab8bb67345d85316f966a24d89617906530b80c91d7826c6bebdbd892c2` is available.",
+          "evidence": [
+            "evidence-a501dab8bb67345d85316f966a24d89617906530b80c91d7826c6bebdbd892c2"
+          ]
         }
       ],
-      "content_hash": "f79bae7d16c9e4d79dd68c4b1abb39a94fd6c197cb6b520c93e387e23443f865",
+      "content_hash": "9d8a52c2b96d4cfc4a4e0afcc97ce8c25a041b0257413853ac405f68a3065798",
       "stale_reasons": []
     },
     {
@@ -10473,14 +10546,14 @@
       "schema_version": 1,
       "page_id": "architecture",
       "lens": "executive",
-      "evidence_hash": "c8bdd4d71a495b750b209e5f5e7aced485ae2e1865c5ee0cfe7f915a34722e4f",
-      "content_hash": "6c95a0e27c0bcde48d312124d5544bf78d9b77df5bacb52a87cd0f6aa4a884aa",
+      "evidence_hash": "876c437db67432d3f39f5e524241b130eb8dc591774819fb11301618234106dd",
+      "content_hash": "09c097e321b82fc32f00a6cf8534439b49e8c7a545a05b4fe6ab320d09b65fad",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "c6e4ba434c96325b5418f7d5eaed0eca6963fe772b9e322de59436b7d28486fe",
-        "output_hash": "6c95a0e27c0bcde48d312124d5544bf78d9b77df5bacb52a87cd0f6aa4a884aa",
+        "input_hash": "f6a9870f9e0fbbab2b2564fec7640cfd1c3b667d98b56265467dc0331a51001e",
+        "output_hash": "09c097e321b82fc32f00a6cf8534439b49e8c7a545a05b4fe6ab320d09b65fad",
         "deterministic": true
       },
       "output_path": "executive/architecture.md",
@@ -10490,14 +10563,14 @@
       "schema_version": 1,
       "page_id": "architecture",
       "lens": "technical",
-      "evidence_hash": "c8bdd4d71a495b750b209e5f5e7aced485ae2e1865c5ee0cfe7f915a34722e4f",
-      "content_hash": "8078d8f8ab97f6acbddb697d0e5542b59361fbb97f36ee3307c3bae9cd86ed97",
+      "evidence_hash": "876c437db67432d3f39f5e524241b130eb8dc591774819fb11301618234106dd",
+      "content_hash": "31d4fbfd866344a0db66ce2d149067007c8b5dcb5a83d601a36b566f16b013ef",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "1ada21939e93780f2904df60291008c81d77992812b9c6357c111cd6d0c4b5bf",
-        "output_hash": "8078d8f8ab97f6acbddb697d0e5542b59361fbb97f36ee3307c3bae9cd86ed97",
+        "input_hash": "19802da00a2caf0b4a517cc13aaa6cd30d027a988e52b26c4e204ae92bcd11fe",
+        "output_hash": "31d4fbfd866344a0db66ce2d149067007c8b5dcb5a83d601a36b566f16b013ef",
         "deterministic": true
       },
       "output_path": "technical/architecture.md",
@@ -10677,14 +10750,14 @@
       "schema_version": 1,
       "page_id": "component-42cb6807ad74b3e2",
       "lens": "executive",
-      "evidence_hash": "34ed9e9694fe6905ef3dcd3ee2cae1e81cd82bda864949458dc754a222296dfe",
-      "content_hash": "2af37f591112ce93925d6c3b74b68bd49bae1d71dda8ff638891ff35f6757754",
+      "evidence_hash": "b730ee6178026fdb9b2e0b72f9b59ea3cee5abd93f779a32f7855ed72fd9076f",
+      "content_hash": "20d6ffb0cb8b66da69892d7383a29f87ea8f71bfd9e78569ee7753cd5d97ad93",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "7604cf83b9a89ad40add31f9d62d53f273de457cdf1ae1ed470e1715269b9b77",
-        "output_hash": "2af37f591112ce93925d6c3b74b68bd49bae1d71dda8ff638891ff35f6757754",
+        "input_hash": "ab994612382fa5ef95a620f57c01f7bcdfba61cefc13f68d9fbdc84a1ca96c5d",
+        "output_hash": "20d6ffb0cb8b66da69892d7383a29f87ea8f71bfd9e78569ee7753cd5d97ad93",
         "deterministic": true
       },
       "output_path": "executive/components/src-main.rs-42cb6807.md",
@@ -10694,14 +10767,14 @@
       "schema_version": 1,
       "page_id": "component-42cb6807ad74b3e2",
       "lens": "technical",
-      "evidence_hash": "34ed9e9694fe6905ef3dcd3ee2cae1e81cd82bda864949458dc754a222296dfe",
-      "content_hash": "c2665d1fc5cfebb8c7109ee09200ace01fb72d86712987dd0cd3abeb2eba18d1",
+      "evidence_hash": "b730ee6178026fdb9b2e0b72f9b59ea3cee5abd93f779a32f7855ed72fd9076f",
+      "content_hash": "47b4f950659066dbb51ce8fa27d50b029c120dc1afa4ba8babcda391c9aaefbe",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "2c8b852c45f337f69da2e5f421ed9869af7a560d880b720725c71375420f5ff3",
-        "output_hash": "c2665d1fc5cfebb8c7109ee09200ace01fb72d86712987dd0cd3abeb2eba18d1",
+        "input_hash": "4f834582bec63239e7b607324a8cdc8e634c958001f6baa63365daa78253a806",
+        "output_hash": "47b4f950659066dbb51ce8fa27d50b029c120dc1afa4ba8babcda391c9aaefbe",
         "deterministic": true
       },
       "output_path": "technical/components/src-main.rs-42cb6807.md",
@@ -10745,14 +10818,14 @@
       "schema_version": 1,
       "page_id": "component-59830ebc3a418411",
       "lens": "executive",
-      "evidence_hash": "36a60a2bfbde919c61429fef56ced9c989b1b1b1fb1d679c54fef93b97ffd17f",
-      "content_hash": "5b24c0a3e6e484bc594b5ebef0d995c338fdc4cd822e5267a5ef4d8e6243381e",
+      "evidence_hash": "658659fed61c14543bad92e7c0ca9fa26142306d2adf3ed6deebebc9cc16d921",
+      "content_hash": "67fbc7640edb6525b6d5082342f673ac73b11bd19defca0d4aa22ee89a1a042a",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "b458415da75da88c424ebf2142475ef336d333a71c8ac0f0de527aa2c91252a8",
-        "output_hash": "5b24c0a3e6e484bc594b5ebef0d995c338fdc4cd822e5267a5ef4d8e6243381e",
+        "input_hash": "9a05ba7b4cbb1dfc5886fddc75ba1965ce17722d693818f828fae14ee943b9eb",
+        "output_hash": "67fbc7640edb6525b6d5082342f673ac73b11bd19defca0d4aa22ee89a1a042a",
         "deterministic": true
       },
       "output_path": "executive/components/tests-59830ebc.md",
@@ -10762,14 +10835,14 @@
       "schema_version": 1,
       "page_id": "component-59830ebc3a418411",
       "lens": "technical",
-      "evidence_hash": "36a60a2bfbde919c61429fef56ced9c989b1b1b1fb1d679c54fef93b97ffd17f",
-      "content_hash": "7d75be4ca4fc609d32c3c02850299fce18752ccb4b6e3beb5346c292514d001f",
+      "evidence_hash": "658659fed61c14543bad92e7c0ca9fa26142306d2adf3ed6deebebc9cc16d921",
+      "content_hash": "0cdc294ba2bab9363d26c48391730063effbd18c840cf2f5266023f44dc111d2",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "c6477c591eabc7fa520cdfe9f67e4bb5e7e93f1c51c0dc77b3eb8f491ddd1325",
-        "output_hash": "7d75be4ca4fc609d32c3c02850299fce18752ccb4b6e3beb5346c292514d001f",
+        "input_hash": "1abc916c261278b398511d4942cdc28c781926f98f91895dad4bd2e9d041c9c4",
+        "output_hash": "0cdc294ba2bab9363d26c48391730063effbd18c840cf2f5266023f44dc111d2",
         "deterministic": true
       },
       "output_path": "technical/components/tests-59830ebc.md",
@@ -10847,14 +10920,14 @@
       "schema_version": 1,
       "page_id": "component-6944c7eac69a4e3f",
       "lens": "executive",
-      "evidence_hash": "0e92e497989bc0dfd1d29ba1298643fd4175e846c663a6c477d2fc775cf75c21",
-      "content_hash": "08801c7b0fc743df3f3812e71149b55354d4d10050dc3a4c64bff146b37fa45c",
+      "evidence_hash": "481ab7a5fc5b0eedb669218f3d608d71a25bbd2082c514e4a026747c423d4604",
+      "content_hash": "73fa3357ab94b71fbbc51a295ae0b20084e65ed24984682fc4f75232202d81bb",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "6dac78253961a626da2ac7331e0bd9cd24e9efb5d3d319dad4dfe1c8491d9ff8",
-        "output_hash": "08801c7b0fc743df3f3812e71149b55354d4d10050dc3a4c64bff146b37fa45c",
+        "input_hash": "a05e6526df3c081a04d76602191378c0fcdbcf926abdf6e9dd6b8c50bdf1e61c",
+        "output_hash": "73fa3357ab94b71fbbc51a295ae0b20084e65ed24984682fc4f75232202d81bb",
         "deterministic": true
       },
       "output_path": "executive/components/src-repo-6944c7ea.md",
@@ -10864,14 +10937,14 @@
       "schema_version": 1,
       "page_id": "component-6944c7eac69a4e3f",
       "lens": "technical",
-      "evidence_hash": "0e92e497989bc0dfd1d29ba1298643fd4175e846c663a6c477d2fc775cf75c21",
-      "content_hash": "209c06a9f8720b2a7700ffaaf0f3f628f887cd901f285be44c3e3460c60bf921",
+      "evidence_hash": "481ab7a5fc5b0eedb669218f3d608d71a25bbd2082c514e4a026747c423d4604",
+      "content_hash": "dc746f53169c41d16aec333ec90a9a0badd18efdd984ca9035e42896a6bd8ec8",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "18cd850a7c546817651ac78412b84d07e832f1694d55191576f1e136d0c2c5e1",
-        "output_hash": "209c06a9f8720b2a7700ffaaf0f3f628f887cd901f285be44c3e3460c60bf921",
+        "input_hash": "ef5eeafb0a08bc4e8bccc6524c5b8e5aa39f0d5e20bf2f0767713b53aec67534",
+        "output_hash": "dc746f53169c41d16aec333ec90a9a0badd18efdd984ca9035e42896a6bd8ec8",
         "deterministic": true
       },
       "output_path": "technical/components/src-repo-6944c7ea.md",
@@ -10983,14 +11056,14 @@
       "schema_version": 1,
       "page_id": "dependencies",
       "lens": "executive",
-      "evidence_hash": "373157eea814192dd1ea4b35faa87f64e3da1d62a7895641f4af713022cbf1b8",
-      "content_hash": "91ab85027df4210ee8e86c1dfdd09afb6bca1a711916015a66b41505fd5aeaf6",
+      "evidence_hash": "0ad560e611c1276468d71a4bb5282aecbe76ca3136ef342822b851111685f00c",
+      "content_hash": "403af02b446f62d872ca8d32b8f6cd1ffccd9a136b76eab37c83bfc03e3b4740",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "f2fefd3b58cd226fa387285e7bbd648400c85fb8e50329e7dae7fc95baf2c92f",
-        "output_hash": "91ab85027df4210ee8e86c1dfdd09afb6bca1a711916015a66b41505fd5aeaf6",
+        "input_hash": "8c55f72b570196269ba712f8ec4d6d67c65f1188c7ce4b0f3d3bbb794dd8bcf7",
+        "output_hash": "403af02b446f62d872ca8d32b8f6cd1ffccd9a136b76eab37c83bfc03e3b4740",
         "deterministic": true
       },
       "output_path": "executive/dependencies.md",
@@ -11000,14 +11073,14 @@
       "schema_version": 1,
       "page_id": "dependencies",
       "lens": "technical",
-      "evidence_hash": "373157eea814192dd1ea4b35faa87f64e3da1d62a7895641f4af713022cbf1b8",
-      "content_hash": "d732b8fd1bb9c450dfac26c9eb2ea1d94b6d441ad171baeb0a8c09c94647d96b",
+      "evidence_hash": "0ad560e611c1276468d71a4bb5282aecbe76ca3136ef342822b851111685f00c",
+      "content_hash": "fc0e8c50232f5c66bccf0abd80cba968b3606d8608f573e4a947e7a5d8b0af9d",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "af33b9cd691ef5dddd4a24a56918c0ee498bbec407b125407c841d7b46a3c9ea",
-        "output_hash": "d732b8fd1bb9c450dfac26c9eb2ea1d94b6d441ad171baeb0a8c09c94647d96b",
+        "input_hash": "9a620f1ecbaec4711cb08adcc2210e14dcdefc4a016035573a8743e225560bcf",
+        "output_hash": "fc0e8c50232f5c66bccf0abd80cba968b3606d8608f573e4a947e7a5d8b0af9d",
         "deterministic": true
       },
       "output_path": "technical/dependencies.md",
@@ -11017,14 +11090,14 @@
       "schema_version": 1,
       "page_id": "domain",
       "lens": "executive",
-      "evidence_hash": "e9336f762ba0a56a8c31905cce9ffdf6aa64b42077b990ef672419e98c63c5ba",
-      "content_hash": "dba51768c1e0814523cb2e8551f0ba7b5149477ee3cd5ac2c78f8d5bee2a8811",
+      "evidence_hash": "ba2d62e01b08648bfce8cc9405346331547bc0c0e0c7c071d28d6206792a6ec0",
+      "content_hash": "74af0b19cc665bbfca5e37d7cfebd6dc2e429c58b08bfdb7ab4bc8177c2135cd",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "c478cae86e60dde689cc34e3defc036dd76009c34e68d5e7eca8933493a04dfc",
-        "output_hash": "dba51768c1e0814523cb2e8551f0ba7b5149477ee3cd5ac2c78f8d5bee2a8811",
+        "input_hash": "ca604df6623c462e0605cc403aca79858af14685e72c553d7bb3d007922661e9",
+        "output_hash": "74af0b19cc665bbfca5e37d7cfebd6dc2e429c58b08bfdb7ab4bc8177c2135cd",
         "deterministic": true
       },
       "output_path": "executive/domain.md",
@@ -11034,14 +11107,14 @@
       "schema_version": 1,
       "page_id": "domain",
       "lens": "technical",
-      "evidence_hash": "e9336f762ba0a56a8c31905cce9ffdf6aa64b42077b990ef672419e98c63c5ba",
-      "content_hash": "51a79560ae8c8961de5d2d59c956586b3615e04f92f86bf4942946f23a9fb770",
+      "evidence_hash": "ba2d62e01b08648bfce8cc9405346331547bc0c0e0c7c071d28d6206792a6ec0",
+      "content_hash": "61338c86e1cf125ad55dfa8fa16c3de12b61cb8b3bbed5c01491f714ebf392d4",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "d9dbae6dde6eeef2cfbf101149f5d77e5377974183e07459275c53ef8dd5f725",
-        "output_hash": "51a79560ae8c8961de5d2d59c956586b3615e04f92f86bf4942946f23a9fb770",
+        "input_hash": "6658c6d282fa44aee66af74bac06d1c75381c871c8c3a1b11529b0c4ea76568c",
+        "output_hash": "61338c86e1cf125ad55dfa8fa16c3de12b61cb8b3bbed5c01491f714ebf392d4",
         "deterministic": true
       },
       "output_path": "technical/domain.md",
@@ -11051,14 +11124,14 @@
       "schema_version": 1,
       "page_id": "index",
       "lens": "executive",
-      "evidence_hash": "b3cadcaf5f6c0610fd18b04d508654ddc8d8ed3d2080c43e58f15c9ffee9fa04",
-      "content_hash": "09fbaa9ebbd4af4e7d545331260ce84655a18c0488c30bdd3d9009f9b437adf1",
+      "evidence_hash": "6fccaf4aa77db29d81f043987d733427eca16dedaefb43449db927311a9e6260",
+      "content_hash": "07b9263fdf72e4c214c54b5b8b0f615068c60913685fd87eea14b6323ec6532b",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "3a2472970000a4e98db7e272147a9efb56237950882f6ca7d956c69c95a16ce6",
-        "output_hash": "09fbaa9ebbd4af4e7d545331260ce84655a18c0488c30bdd3d9009f9b437adf1",
+        "input_hash": "437c14d8cc2c4379e15ebcf557dae0eff1c25eec457053391b1bd7a72c04bbdd",
+        "output_hash": "07b9263fdf72e4c214c54b5b8b0f615068c60913685fd87eea14b6323ec6532b",
         "deterministic": true
       },
       "output_path": "executive/index.md",
@@ -11068,14 +11141,14 @@
       "schema_version": 1,
       "page_id": "index",
       "lens": "technical",
-      "evidence_hash": "b3cadcaf5f6c0610fd18b04d508654ddc8d8ed3d2080c43e58f15c9ffee9fa04",
-      "content_hash": "f3f0384f3370c4718896d9626a81e06e1634bdc7a6d5b7868629e109d049c4b2",
+      "evidence_hash": "6fccaf4aa77db29d81f043987d733427eca16dedaefb43449db927311a9e6260",
+      "content_hash": "9104b904d0756c556069b32d3f0881b155a57e3452bd72a53d9451f92e0fb4f0",
       "generator": {
         "schema_version": 1,
         "adapter": "fact-renderer",
         "generator_version": "1",
-        "input_hash": "cb4d9ead884f323ad83a876269e41f18886a1e09081a790a76ba2d0d6a09e6fd",
-        "output_hash": "f3f0384f3370c4718896d9626a81e06e1634bdc7a6d5b7868629e109d049c4b2",
+        "input_hash": "e3564efbf387d72607066a1bc1d1d4f2e7e76b10f7dbe53e51542a9193befb6c",
+        "output_hash": "9104b904d0756c556069b32d3f0881b155a57e3452bd72a53d9451f92e0fb4f0",
         "deterministic": true
       },
       "output_path": "technical/index.md",
@@ -11165,13 +11238,13 @@
         "evidence-0c2d9d50615068cc6e0efd15d543017e55c95d84d6105702b8bc21547bc11e2e",
         "evidence-0c3165578e9e1d19e71a6bffe118feecaeca8e12d14f9555e9f2fb343ac5d5d6",
         "evidence-0cacc4105f5382910f29fd9bf9f6cfb31b61d1c050a31c257ff9db387c45e862",
+        "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d",
         "evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335",
         "evidence-11c1d030634a20828f4dec17cf2abeb75332d7c5b86be809c70ac73a86d4d127",
         "evidence-12dea0cd13672f49cbb1b3c10804a7b6689c5b207fc6bfc2d29b98bdd5379811",
         "evidence-13307b3c9088cd4d6e6d14a2fe524c8403e4860bcd9da954d8c57087de0b590c",
         "evidence-13db296bf7c43c4292f441c8db5f4d71726f35e61aea40a39c123564d03b376a",
         "evidence-150f28264bdfaf1535fe3a0fc7498ff6d5a61300759e8cb7cece50a9cecc3d6c",
-        "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49",
         "evidence-1eb41993b5bcc6c8ac7eb4a340fc6b7f0ca816f5d60df779e3c5f472d0104d2d",
         "evidence-1f390351de6e3902fa53ffe30cb4906df25ec731ae3491df0861d154a4421205",
         "evidence-1f75f786b56aae2f6b402906cc85cf73fc1a9ba7466db62b1e2fa5fa428c26a7",
@@ -11211,7 +11284,6 @@
         "evidence-47a186046dbfad46e3595df8502e25827d40de3b5581143e1e574de1d1825e96",
         "evidence-47d9853390c9efbb3d3a4718a48b3f472aa0df9d210675f85e55bf59d1618201",
         "evidence-48c0660f9eeb26d5c2dc0526a6767a003500ff2fc27e2c8d0de2dc9d0b9a4404",
-        "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5",
         "evidence-4e5057a9b83e83689f66ab4e8cbdc304a447fea216aed7d2d817632e27d43e5c",
         "evidence-4e87415d36bf0396cc00679eef283add8262b08d9c4fb0cb6ae4f8ffb0da63cf",
         "evidence-4f16fc37bd968e0c905c23d5e5cb5f828a73afd4bc8b7b63a08970abcf36da4f",
@@ -11252,6 +11324,7 @@
         "evidence-73ab02fe022f2fb5ed3fb24a13c171622acea9d5291574b3c389e3c728572de8",
         "evidence-7545777545f01b78fb054be7e3ad8990feae27cd7e4e00301910ce7b4b00d676",
         "evidence-760eb3308f0e7a1f556ace12adf1df1bef37554deb748e5db152622abb870833",
+        "evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965",
         "evidence-7743ac4a2d188121b8a7154867f65227161cc4b72cd9b46142a27b600613023b",
         "evidence-779ce4cd6216088d91801039662f6f421aa990342e05e0ea8aa05d6fce20d4a4",
         "evidence-787737e46c500aeb62b21e55ce5b74f9e16c7c2475fdb4b75749d8be32473249",
@@ -11272,7 +11345,6 @@
         "evidence-8ad99d8be9f8d855b036b16755b1cf4c6f61418298bb310eb80d75baaa25324a",
         "evidence-8b7dc827f9c6855a7525c088846fe46879dc9e059b6c704918ea3518799c06c0",
         "evidence-8cbaa6b7d074a66f5ca759b03de28dacfae20874d35a419e5383fdd772802d2c",
-        "evidence-95ae03d915b06e55551b5e12686ca8c14afb9db8c5593a0b03e5e6dd7b41395b",
         "evidence-97638469f6a9f4d75c1b08398fc4ec4825255baaf4f4928d0f90feb3064c410d",
         "evidence-99174a426ce6c3f3884a6008b8a65e223e39ca26557eba41febc2dbcfeec2570",
         "evidence-9a6d831afc621c822fe868b8f3e0b44865b5772b09c3b1bf777bec293420413d",
@@ -11311,12 +11383,13 @@
         "evidence-bcbf0ab2e6bddf497f1b08bcd3e178c84eb992a14b8b1d3b822a96bd62b1b7ad",
         "evidence-bce49bd30072c726361f3724d5cdd84cb8b3025743778a0565240d1b96ed237a",
         "evidence-be62eeffcb90e58688c31dc37aa2b7f8b8edfd0d7f09ea63aef9fcc358857d92",
+        "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054",
         "evidence-c1c7f8f480db4a9933b3a8db35e4cd2fe7da6d41c14a46b2b35d2ca15226bfae",
         "evidence-c3c4909e7ba23a9c21f9def8d9ed1a6b1c047feee873c4835cd0f34d16847c71",
         "evidence-c3c4f071c1b5c6a4f3c342b6019d4f149445cad550ed095c5b2bacdd2f3a1edf",
         "evidence-c3f5df3c9e5607071efb58e5b6a96db1a84be78cf748e199fedb9ec925eaf4f5",
         "evidence-c3fad478b53221e58937abb9fbf74e37b33ca5393dcfc0781ae2a5cb1bc18f3e",
-        "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0",
+        "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b",
         "evidence-c5622bb71087c874780b471334c339543d4d809d7361f783f4a1aab762a24108",
         "evidence-c63b859eb721f89b8e1640f235014388131af3017425deaae9793020c4693e0e",
         "evidence-c7a4bdd5e061f903db1c20fda0c53bd30a6f26ba34c227b314f56837f654162f",
@@ -11333,7 +11406,9 @@
         "evidence-d3fc60b741b3c22b409fb4237183e7093e1bdc8404c1261f5085dcbca39acbbd",
         "evidence-d67d3de4b7eb7c547191b8fd98b093f022831fd1ae0ba5607f302ba2a7b93e7d",
         "evidence-d6e4b3c4394f7751851f4eb2492378ebf0b686f7c5a6ceff1f3a9b97bec5de3e",
+        "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9",
         "evidence-dd2e711281127664f4ad77b138134af59c3f85aef8a456d541eec6aaed2892e4",
+        "evidence-dfd91f3f762a5577897759d2fa20af4242c71cb2838e0df5f5e3535b1086b1bd",
         "evidence-e08bbaba3000dd174b6bd5a33e831b46b1165f000d80e436c6fb1e15d25a9662",
         "evidence-e27ffdc6581ba0f3f7973124d560ea8c3b03fabfb88bac72a4afe0ae19ab5587",
         "evidence-e381139e1f72c625327e5468813a3770c29da104ab786b873021662f76a7dc3f",
@@ -11391,7 +11466,7 @@
         "evidence-a538c44a88c31d0949fee67e4b60f2931331eb8e48db14711bcc24cc6079270f"
       ],
       "component-42cb6807ad74b3e2": [
-        "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49"
+        "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054"
       ],
       "component-52e29b2e53835c5a": [
         "evidence-501c50ea6b66866f4cd586d3fe9f60fd045f30bce49ce1950dadde3861da4f42",
@@ -11426,9 +11501,9 @@
         "evidence-afc9f4e63b999612731c807a51e940fd8c8547e322f6856382eee7124caa6f74",
         "evidence-b67a0f69732c75f2cf24f00f6c4b77efe42e1367f3f02164922aa3e51a3a10c8",
         "evidence-b7b5da996ab2e7ae660336878edaf0aa9efb32456ea39bfa2305ccf567eb3139",
-        "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0",
         "evidence-c8342fb581708e34729a76de605cc5a0fa6eeb21eb5e3057a8708688a307067f",
         "evidence-d3fc60b741b3c22b409fb4237183e7093e1bdc8404c1261f5085dcbca39acbbd",
+        "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9",
         "evidence-e381139e1f72c625327e5468813a3770c29da104ab786b873021662f76a7dc3f",
         "evidence-f096e93db456fc85d87b7c94a52374336a0a59bece2e5942b6d9a3560027457e",
         "evidence-f23354ff4f4388c3ee9541a0b2b3c36265995ffc6457bdace05c1e856ebc122f",
@@ -11446,7 +11521,8 @@
         "evidence-8cbaa6b7d074a66f5ca759b03de28dacfae20874d35a419e5383fdd772802d2c"
       ],
       "component-6944c7eac69a4e3f": [
-        "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5"
+        "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d",
+        "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b"
       ],
       "component-86b531c9e17ff100": [
         "evidence-0c3165578e9e1d19e71a6bffe118feecaeca8e12d14f9555e9f2fb343ac5d5d6",
@@ -11533,6 +11609,7 @@
         "evidence-67597087bb31e2278f6bcb489508ddea6e405a78a7836dc1494a746308fe60ae",
         "evidence-68461f5d5e592ae9291ab2e2919ee55d392b79b6bff6b20f64a16552a67e6f91",
         "evidence-7545777545f01b78fb054be7e3ad8990feae27cd7e4e00301910ce7b4b00d676",
+        "evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965",
         "evidence-779ce4cd6216088d91801039662f6f421aa990342e05e0ea8aa05d6fce20d4a4",
         "evidence-787737e46c500aeb62b21e55ce5b74f9e16c7c2475fdb4b75749d8be32473249",
         "evidence-7918aa2fa80336e1688dabcdba08e69de0a6be5089d899bbb5757fbf74ae0ea4",
@@ -11543,7 +11620,6 @@
         "evidence-84b4e75bf96057e4bfc9c86c84a16bf25bfbf5fc07fcfe55743b43c8be7b2f73",
         "evidence-88774db1e54c3e0ec05b42468d287e1d8772434ef67678c22434cb35dbd2fd73",
         "evidence-8ad99d8be9f8d855b036b16755b1cf4c6f61418298bb310eb80d75baaa25324a",
-        "evidence-95ae03d915b06e55551b5e12686ca8c14afb9db8c5593a0b03e5e6dd7b41395b",
         "evidence-97638469f6a9f4d75c1b08398fc4ec4825255baaf4f4928d0f90feb3064c410d",
         "evidence-99174a426ce6c3f3884a6008b8a65e223e39ca26557eba41febc2dbcfeec2570",
         "evidence-9a6d831afc621c822fe868b8f3e0b44865b5772b09c3b1bf777bec293420413d",
@@ -11586,6 +11662,7 @@
         "evidence-d67d3de4b7eb7c547191b8fd98b093f022831fd1ae0ba5607f302ba2a7b93e7d",
         "evidence-d6e4b3c4394f7751851f4eb2492378ebf0b686f7c5a6ceff1f3a9b97bec5de3e",
         "evidence-dd2e711281127664f4ad77b138134af59c3f85aef8a456d541eec6aaed2892e4",
+        "evidence-dfd91f3f762a5577897759d2fa20af4242c71cb2838e0df5f5e3535b1086b1bd",
         "evidence-e08bbaba3000dd174b6bd5a33e831b46b1165f000d80e436c6fb1e15d25a9662",
         "evidence-e27ffdc6581ba0f3f7973124d560ea8c3b03fabfb88bac72a4afe0ae19ab5587",
         "evidence-e814c8dfeea0d266d707baf62fe81ae943cbfe733ec12caadb8e83997d4ff584",
@@ -11608,10 +11685,10 @@
       ],
       "domain": [
         "evidence-183274b203b12d78e285b9935fe41db6aacd960676b7233b790ab6b68f4837c2",
-        "evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704",
         "evidence-48a3490333e70b33d7ec8abea9a99e550f00ff93eae03fa8d87fa1e3ec9c2ee3",
         "evidence-59167d62e0daa0255d2f69b305f0b1205f0f3c6e6d0dfc179080ecb4352a0a2b",
         "evidence-5ca8ccff6807d4d8d13a233d6cee03c1855ca0107a5b0dae61f8605353d0c2df",
+        "evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d",
         "evidence-87d83d85e12f1b67cce19ac591d545ecc85d74bf07a13177b5966cd24392c6f8",
         "evidence-ae28f0d5d9a7ea76a9a86d36461a12c514bae195787ed2849e4ebadf71da244f",
         "evidence-e3575b1e441f79076ce024068d623205f881ec965a3f312dbcc80c943bb79e07"
@@ -11620,11 +11697,10 @@
         "evidence-089ae1ba0eb98ec3f9151e49ae58d9c403b99378a250079723cd39cb25c5272f",
         "evidence-0b893179983f5e8b93023cd95e2b9ac281ad5439904226f832c397ba8be17a59",
         "evidence-0c3165578e9e1d19e71a6bffe118feecaeca8e12d14f9555e9f2fb343ac5d5d6",
+        "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d",
         "evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335",
         "evidence-12dea0cd13672f49cbb1b3c10804a7b6689c5b207fc6bfc2d29b98bdd5379811",
         "evidence-183274b203b12d78e285b9935fe41db6aacd960676b7233b790ab6b68f4837c2",
-        "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49",
-        "evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704",
         "evidence-2738b0f8ec46dd0a515ed278c0a4b94d94372e09ddb3697ad979d5c21721e337",
         "evidence-292a9f953f0c7e022bc3e8a0e48f23397032788da396669ae3a477e84319e4fa",
         "evidence-2a0f65a7cd486b29abc67da7d70d807a68acd5667d571db7b2695adc87a7ae1c",
@@ -11642,7 +11718,6 @@
         "evidence-3fb4b8559bae9bda7fcf032a67b4a942bee7b6eef2eb0ded3f59a9a100e9e41a",
         "evidence-42c4f8af5981a5586c8acf96d5384a5a54b5a6370df111bb2579aff74ff43958",
         "evidence-48a3490333e70b33d7ec8abea9a99e550f00ff93eae03fa8d87fa1e3ec9c2ee3",
-        "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5",
         "evidence-4f16fc37bd968e0c905c23d5e5cb5f828a73afd4bc8b7b63a08970abcf36da4f",
         "evidence-4f69a6c3c1c8b6f64e8be659e5aa79586b1811a15539622ba5936b4a8064cd71",
         "evidence-501c50ea6b66866f4cd586d3fe9f60fd045f30bce49ce1950dadde3861da4f42",
@@ -11657,6 +11732,7 @@
         "evidence-5eacb62930f1c45e0c1b9a7f35c8b5f8304303c8b76967dd733b3bf444e65d08",
         "evidence-5ee69b3d11fc0b6671591a2239105c71391e0c08e98b65f132803c3e2d04789e",
         "evidence-60f8cb8ba9c59a6a90735300116d20bc87ddc34af16060eb39bc27c6d77c8a0c",
+        "evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d",
         "evidence-626db265bcae2394fde722d1f5ec4849b8872ec3c1e7d33ee7ddaf4bd2aa5a08",
         "evidence-639eb19ca6f07f79bd1d2c862fed8c3fa88f00e9c494c196a51893b7bfeb6bb5",
         "evidence-64ea4735079146e366882a5f8eabce19ccd6715ed79b7a81936d37bae16ca0ba",
@@ -11693,9 +11769,10 @@
         "evidence-bcbf0ab2e6bddf497f1b08bcd3e178c84eb992a14b8b1d3b822a96bd62b1b7ad",
         "evidence-bce30c401c3b42402d5682e54a78869e181c6d3f266af82645de6ad7116d82eb",
         "evidence-be62eeffcb90e58688c31dc37aa2b7f8b8edfd0d7f09ea63aef9fcc358857d92",
+        "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054",
         "evidence-c1c7f8f480db4a9933b3a8db35e4cd2fe7da6d41c14a46b2b35d2ca15226bfae",
         "evidence-c3c4909e7ba23a9c21f9def8d9ed1a6b1c047feee873c4835cd0f34d16847c71",
-        "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0",
+        "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b",
         "evidence-c63b859eb721f89b8e1640f235014388131af3017425deaae9793020c4693e0e",
         "evidence-c8342fb581708e34729a76de605cc5a0fa6eeb21eb5e3057a8708688a307067f",
         "evidence-cd07f5848a7b884100a217f656a9a7d70a2972b3fc95aa89a5e2c9b71a9b9c57",
@@ -11705,6 +11782,7 @@
         "evidence-d3fc60b741b3c22b409fb4237183e7093e1bdc8404c1261f5085dcbca39acbbd",
         "evidence-d781e2ca5ec3a273dcae95f77d82467ae43909c3b7c9504458de3dbd60c77c35",
         "evidence-d88e9fdcda6cb4616f14222faf970614b54818496177ac6d3294434eb98d618b",
+        "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9",
         "evidence-e3575b1e441f79076ce024068d623205f881ec965a3f312dbcc80c943bb79e07",
         "evidence-e381139e1f72c625327e5468813a3770c29da104ab786b873021662f76a7dc3f",
         "evidence-e7ea06ae5914896a1db18f7fbeb76273dfc92567e691d94a65f3ea5b47cf32c1",
@@ -11797,6 +11875,11 @@
         "architecture",
         "dependencies"
       ],
+      "evidence-106e6653665ca64656471dcb79eebf99dac4447b396c834bdf1d85655243608d": [
+        "architecture",
+        "component-6944c7eac69a4e3f",
+        "index"
+      ],
       "evidence-111de24738406ce0c9cc434e7d97e1b4ef83bb6c70c7b50aeec1e3dd551a4335": [
         "architecture",
         "component-00c74c60e6fa2b1d",
@@ -11827,11 +11910,6 @@
         "domain",
         "index"
       ],
-      "evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49": [
-        "architecture",
-        "component-42cb6807ad74b3e2",
-        "index"
-      ],
       "evidence-1eb41993b5bcc6c8ac7eb4a340fc6b7f0ca816f5d60df779e3c5f472d0104d2d": [
         "architecture",
         "dependencies"
@@ -11843,10 +11921,6 @@
       "evidence-1f75f786b56aae2f6b402906cc85cf73fc1a9ba7466db62b1e2fa5fa428c26a7": [
         "architecture",
         "dependencies"
-      ],
-      "evidence-21342221ac0d27a54b97b20e6bc9809b29c7a64129629ca5830c36f7c5974704": [
-        "domain",
-        "index"
       ],
       "evidence-22e39e39c59e544d54d86c3160c10958869bd06c7cd1aaf24a50f76abd10cc6d": [
         "architecture",
@@ -12020,11 +12094,6 @@
         "architecture",
         "dependencies"
       ],
-      "evidence-498be6e3a7ac7b89184c3e8d9f49560689d5a776ba0f4bfc80085965a40b14b5": [
-        "architecture",
-        "component-6944c7eac69a4e3f",
-        "index"
-      ],
       "evidence-4e5057a9b83e83689f66ab4e8cbdc304a447fea216aed7d2d817632e27d43e5c": [
         "architecture",
         "dependencies"
@@ -12153,6 +12222,10 @@
         "component-59830ebc3a418411",
         "index"
       ],
+      "evidence-6170b6103df71698f7bf492b474802a3d63a9682082455c513ee95af502a0e4d": [
+        "domain",
+        "index"
+      ],
       "evidence-626db265bcae2394fde722d1f5ec4849b8872ec3c1e7d33ee7ddaf4bd2aa5a08": [
         "architecture",
         "component-59830ebc3a418411",
@@ -12217,6 +12290,10 @@
         "architecture",
         "component-86b531c9e17ff100",
         "index"
+      ],
+      "evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965": [
+        "architecture",
+        "dependencies"
       ],
       "evidence-7743ac4a2d188121b8a7154867f65227161cc4b72cd9b46142a27b600613023b": [
         "architecture",
@@ -12326,10 +12403,6 @@
         "index",
         "operations",
         "testing"
-      ],
-      "evidence-95ae03d915b06e55551b5e12686ca8c14afb9db8c5593a0b03e5e6dd7b41395b": [
-        "architecture",
-        "dependencies"
       ],
       "evidence-97638469f6a9f4d75c1b08398fc4ec4825255baaf4f4928d0f90feb3064c410d": [
         "architecture",
@@ -12503,6 +12576,11 @@
         "component-ce68b8142d317c30",
         "index"
       ],
+      "evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054": [
+        "architecture",
+        "component-42cb6807ad74b3e2",
+        "index"
+      ],
       "evidence-c1c7f8f480db4a9933b3a8db35e4cd2fe7da6d41c14a46b2b35d2ca15226bfae": [
         "architecture",
         "component-b1a35a68f14e6962",
@@ -12525,9 +12603,9 @@
         "architecture",
         "dependencies"
       ],
-      "evidence-c434245c20ea24f00d47f4f1fe82bc6cfe636fbba4a25b2a1ee1339ee61fa9f0": [
+      "evidence-c4d1182516e8fdcf61a56438e39d33d34c7c9e0935c78a8b5a457965d8ed338b": [
         "architecture",
-        "component-59830ebc3a418411",
+        "component-6944c7eac69a4e3f",
         "index"
       ],
       "evidence-c5622bb71087c874780b471334c339543d4d809d7361f783f4a1aab762a24108": [
@@ -12619,7 +12697,16 @@
         "operations",
         "testing"
       ],
+      "evidence-dc0293a5ff588e833cf54cb5cb99e43fc913d99a1ea4076c57f7489e9778c4a9": [
+        "architecture",
+        "component-59830ebc3a418411",
+        "index"
+      ],
       "evidence-dd2e711281127664f4ad77b138134af59c3f85aef8a456d541eec6aaed2892e4": [
+        "architecture",
+        "dependencies"
+      ],
+      "evidence-dfd91f3f762a5577897759d2fa20af4242c71cb2838e0df5f5e3535b1086b1bd": [
         "architecture",
         "dependencies"
       ],
@@ -12763,7 +12850,7 @@
   "source_hashes": {
     ".klaar/wiki.toml": "6e9839b6237c05058f55be46fe4a9186088b5c698790cfd9a40993fb73c64aa8",
     "Cargo.toml": "fc2a57666937ee8f95abe51cc3c97618320d0d12dbbf4ce6e7268705ea277ed0",
-    "README.md": "7efab22108f24fb43f2c7c672a0491e1f840da224eabfd531370bdd1ae27209e",
+    "README.md": "a4aeda448617c28ccd5ef53d12aa6de37419e81767bb45496484ee2eac4810f0",
     "benches/cache_bench.rs": "105636969131fd7cda3bbe2978541ed90b2774814e4e1d7a7c5de48846786589",
     "benches/diff_bench.rs": "99cb1a20f4c29270b751fc6bece088909f97cf37bcd78d417d424f58ffd1f539",
     "benches/wiki_bench.rs": "afe23a0f853c5e45a6fac5f4de219a4769d4a6396f42d08f7fce5eb7351e118e",
@@ -12781,11 +12868,12 @@
     "src/db/sqlite.rs": "b73b04418a30dff8a13eb89ad6b130dcb892bd48389e388efddc4e25402744a0",
     "src/embedder/mod.rs": "3e038d744577c4687c8ace9cde801dd9127a537033e7ea50d3017a89615d6f35",
     "src/lib.rs": "ee30c0b53a8c9ce476dbf6f6daf9ea7d351a0051d9eb353cf2cb36eddfe4b70f",
-    "src/main.rs": "e9888b1d07da0406d3258bb9671578e115d37d084b79d6a0f62712aa6f08e200",
+    "src/main.rs": "584445c62659acc1900c8f4dba38d567c91f060099e92a2cff521212beb063e3",
     "src/mcp/mod.rs": "4ec0c3850d5fbfed8723eb719051b6784aabc65e6954402ba7ee33d3e16d3360",
     "src/mcp/tools.rs": "f6ee2ff2c0eae4a99d7b3ad27fdd0c23abca5f539517b1b310454c5c0f8da96d",
     "src/parser/mod.rs": "d3a24190cd2e9f65cd3fb0a8fd89e9f5318ab8f90850dd24314944dbc90d1b78",
-    "src/repo/mod.rs": "9e75324fe6c2f11689c64fd3267f8ebcbd60794ec9995cef84f6f135956b1527",
+    "src/repo/mod.rs": "5d2f681b8ee94db9b7a4fcd5193a4de22e18b60994babd308dfef2341d818873",
+    "src/repo/review.rs": "44de36ac35bdb3a3f473ab17def301247e11c656146ead9648f598ba878c0453",
     "src/tools/apply.rs": "fbdc0aeba878d7d3e1d90e1ce4e4c7e8cfefca1554d69b7945c8b76ce15be4c9",
     "src/tools/diagram.rs": "e676361a75ed68a473bc989955c87f5d6b4bc7f9d98f368e2592f177dcda7f5b",
     "src/tools/gatekeeper.rs": "8d0c1d82c5cc2a5cd8eb4fd0a4a61af9a3f6ecd179cc019fc14c3bdf1e82aa4b",
@@ -12860,7 +12948,7 @@
     "tests/fixtures/wiki/typescript-basic/src/models.ts": "31b5afeaf5200189f06c0e4658e908fcaf95c071997d6eb3585611e3a48249ff",
     "tests/fixtures/wiki/typescript-basic/test.js": "8085290e2351c9e952ef1c1a89a427eefe4926abbc850f2f1542f3ce93ad4182",
     "tests/integration_tests.rs": "43041ba28fb79829d4020a2b4590329e4378f6f2d85e2d3a51b2aac9acb9fea7",
-    "tests/repo_facts_cli.rs": "908dc4ee253b1e8522f73f74c3cc610adc5b35cb9fb98078d1e1579947bd36c6",
+    "tests/repo_facts_cli.rs": "73fb45c9886c0760c996e2bd5afecf02dfa0278c4cb6cdd119e63d0cd1fb735d",
     "tests/wiki_integration.rs": "68342ea65a05ceaa742cf1bd0495d38aad53101bb686a84c134d5dd61cde17a7"
   },
   "diagnostics": [
@@ -12881,21 +12969,21 @@
     {
       "code": "build-2",
       "level": "Warning",
-      "message": "147 evidence items were safely omitted from page architecture",
+      "message": "149 evidence items were safely omitted from page architecture",
       "path": null,
       "evidence_id": null
     },
     {
       "code": "build-3",
       "level": "Warning",
-      "message": "36 evidence items were safely omitted from page index",
+      "message": "37 evidence items were safely omitted from page index",
       "path": null,
       "evidence_id": null
     },
     {
       "code": "build-4",
       "level": "Warning",
-      "message": "66 evidence items were safely omitted from page dependencies",
+      "message": "67 evidence items were safely omitted from page dependencies",
       "path": null,
       "evidence_id": null
     },

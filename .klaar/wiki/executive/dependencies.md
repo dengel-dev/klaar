@@ -65,12 +65,12 @@ klaar_version: '1.0.0'
 - Source-backed evidence `evidence-67597087bb31e2278f6bcb489508ddea6e405a78a7836dc1494a746308fe60ae` is available.
 - Source-backed evidence `evidence-68461f5d5e592ae9291ab2e2919ee55d392b79b6bff6b20f64a16552a67e6f91` is available.
 - Source-backed evidence `evidence-7545777545f01b78fb054be7e3ad8990feae27cd7e4e00301910ce7b4b00d676` is available.
+- Source-backed evidence `evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965` is available.
 - Source-backed evidence `evidence-779ce4cd6216088d91801039662f6f421aa990342e05e0ea8aa05d6fce20d4a4` is available.
 - Source-backed evidence `evidence-787737e46c500aeb62b21e55ce5b74f9e16c7c2475fdb4b75749d8be32473249` is available.
 - Source-backed evidence `evidence-7918aa2fa80336e1688dabcdba08e69de0a6be5089d899bbb5757fbf74ae0ea4` is available.
 - Source-backed evidence `evidence-79fc40f6bc30e93081554d55da86d293c4cdbc8d9f26164fe5ea633ad3f892e8` is available.
 - Source-backed evidence `evidence-7c6353b0e89c0115a16c7ef235bdafe327c487b4800b0e2f55e9afb35856300e` is available.
-- Source-backed evidence `evidence-7e5b75ada852b3229a147c9e3b9ebdec67c7678567d0fea7abb04da068c6fdc3` is available.
 
 ## Evidence
 
@@ -132,9 +132,9 @@ klaar_version: '1.0.0'
 - `evidence-67597087bb31e2278f6bcb489508ddea6e405a78a7836dc1494a746308fe60ae`: `src/wiki/safety.rs`
 - `evidence-68461f5d5e592ae9291ab2e2919ee55d392b79b6bff6b20f64a16552a67e6f91`: `tests/fixtures/wiki/rust-basic/src/service.rs`
 - `evidence-7545777545f01b78fb054be7e3ad8990feae27cd7e4e00301910ce7b4b00d676`: `src/wiki/process.rs`
+- `evidence-76db358c1820d5a68149f306122f24f7ffc937ef4a318184203b744311263965`: `src/repo/mod.rs`
 - `evidence-779ce4cd6216088d91801039662f6f421aa990342e05e0ea8aa05d6fce20d4a4`: `src/wiki/mod.rs`
 - `evidence-787737e46c500aeb62b21e55ce5b74f9e16c7c2475fdb4b75749d8be32473249`: `src/wiki/build.rs`
 - `evidence-7918aa2fa80336e1688dabcdba08e69de0a6be5089d899bbb5757fbf74ae0ea4`: `src/wiki/build.rs`
 - `evidence-79fc40f6bc30e93081554d55da86d293c4cdbc8d9f26164fe5ea633ad3f892e8`: `src/wiki/viewer.rs`
 - `evidence-7c6353b0e89c0115a16c7ef235bdafe327c487b4800b0e2f55e9afb35856300e`: `src/tools/index.rs`
-- `evidence-7e5b75ada852b3229a147c9e3b9ebdec67c7678567d0fea7abb04da068c6fdc3`: `tests/fixtures/wiki/rust-basic/src/lib.rs`
