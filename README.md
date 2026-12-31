@@ -14,6 +14,21 @@
 
 klaar stores agent memory (decisions, locks, ROI, recall) in SQLite (`sqlite` feature, on by default): one `klaar.sqlite3` file, FTS5 for BM25 and brute-force cosine for vectors. Data written by earlier klaar releases that used SurrealDB is not read; the memory store starts fresh. `klaar repo-facts --path DIR` prints deterministic repository facts and needs no memory store.
 
+### Find related files for review
+
+`klaar repo-facts --path . --review-target src/api.rs` adds a
+`review_suggestions` map keyed by repository-relative path. Repeat the flag
+to query several files independently in one scan. Subprocess clients can pass
+the same list as a JSON string array in `KLAAR_REVIEW_TARGETS`. Explicit flags
+take precedence. Plain scans omit the map.
+
+Each target gets up to three paths. Klaar looks for files mentioning symbols
+declared by the target and files declaring symbols mentioned by the target.
+Each name counts once per file, with more weight for rare names. Klaar sums
+reciprocal ranks from symbol search and two levels of reverse imports, breaking
+ties by path. Comments and strings can match. Use these paths as reading hints
+and check the source before drawing conclusions.
+
 ## 🚀 Why klaar?
 
 AI coding agents are powerful, but they suffer from significant operational inefficiencies:

@@ -7,8 +7,8 @@ repository_id: 'repository-056d4bfb1ee07a42cc3483a1be79ee4aac9eabf9655f7d0dbeec9
 klaar_version: '1.0.0'
 ---
 
-- Source-backed evidence `evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49` is available.
+- Source-backed evidence `evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054` is available.
 
 ## Evidence
 
-- `evidence-1bda6447f1debdf9555d314891a4e20b3e2f04a6cb1f217b2872e5048a4a5f49`: `src/main.rs`
+- `evidence-bfab9e85b8ee480f6ed260f25fcc413b1ab1672580f61f4df0fbc39217edd054`: `src/main.rs`
